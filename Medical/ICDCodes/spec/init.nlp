@@ -8,11 +8,11 @@
 
 @CODE
 
-G("codes") = getconcept(findroot(),"codes");
-L("code") = getconcept(G("codes"),"3");
-L("code") = getconcept(G("codes"),"4");
-L("code") = getconcept(G("codes"),"5");
-L("code") = getconcept(G("codes"),"6");
-L("code") = getconcept(G("codes"),"7");
+G.codes = getconcept(findroot(),"codes");
+L.code = getconcept(G.codes,"3");
+L.code = getconcept(G.codes,"4");
+L.code = getconcept(G.codes,"5");
+L.code = getconcept(G.codes,"6");
+L.code = getconcept(G.codes,"7");
 
 @@CODE

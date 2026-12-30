@@ -16,7 +16,7 @@
 ###############################################
 
 @POST
-AddPeople(N(1),"event",N("$text",3));
+AddPeople(N1,"event",N3.$text);
 single();
 
 @RULES
@@ -31,7 +31,7 @@ _event <-
 ###############################################
 
 @POST
-AddPeople(N(2),"event","charged");
+AddPeople(N2,"event","charged");
 single();
 
 @RULES
@@ -46,7 +46,7 @@ _event <-
 ###############################################
 
 @POST
-AddPeople(N(4),"event","charged");
+AddPeople(N4,"event","charged");
 single();
 
 @RULES
@@ -63,8 +63,8 @@ _event <-
 ###############################################
 
 @POST
-AddPeople(N(1),"title",N("$text",4));
-AddPeopleAttr(N(1),"event","assigned");
+AddPeople(N1,"title",N4.$text);
+AddPeopleAttr(N1,"event","assigned");
 single();
 
 @RULES

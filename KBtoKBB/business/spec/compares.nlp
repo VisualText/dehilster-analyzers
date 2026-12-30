@@ -8,8 +8,8 @@
 
 @PATH _ROOT _paragraph _sentence
 
-@POST S("type") = "total"; single();
+@POST S.type = "total"; single();
 @RULES _operator <- a total of @@
 
-@POST S("type") = ">"; single();
+@POST S.type = ">"; single();
 @RULES _operator <- more than @@

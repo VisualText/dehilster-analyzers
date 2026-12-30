@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("abrev",2) = strtolower(N("$text",1));
+X2.abrev = strtolower(N1.$text);
 
 @RULES
 _xNIL <-
@@ -17,7 +17,7 @@ _xNIL <-
 	@@
 
 @POST
-X("completo",2) = strtolower(N("$text",1));
+X2.completo = strtolower(N1.$text);
 
 @RULES
 _xNIL <-

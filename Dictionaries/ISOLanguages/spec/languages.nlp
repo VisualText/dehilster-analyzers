@@ -9,17 +9,17 @@
 @PATH _ROOT _LINE _language
 
 @POST
-L("lang") = strtolower(N("$text",1));
+L.lang = strtolower(N1.$text);
 
-X("langcon",2) = getconcept(G("languages"),L("lang"));
-if (X("note",3)) {
-	addstrval(X("langcon",2),"note",X("note",3));
+X2.langcon = getconcept(G.languages,L.lang);
+if (X3.note) {
+	addstrval(X2.langcon,"note",X3.note);
 }
-addstrval(X("langcon",2),"iso2",strval(X("con2",2),"iso"));
-addstrval(X("langcon",2),"iso3",strval(X("con2",2),"iso3"));
+addstrval(X2.langcon,"iso2",strval(X2.con2,"iso"));
+addstrval(X2.langcon,"iso3",strval(X2.con2,"iso3"));
 
-addstrval(X("con",2),"language",L("lang"));
-addstrval(X("con2",2),"language",L("lang"));
+addstrval(X2.con,"language",L.lang);
+addstrval(X2.con2,"language",L.lang);
 
 @RULES
 _xNIL <-

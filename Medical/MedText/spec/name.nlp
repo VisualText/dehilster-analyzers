@@ -10,12 +10,12 @@
 
 @POST
 
-L("con") = getconcept(G("text"),"patient");
-addstrval(L("con"),"name",phrasetext());
-addstrval(L("con"),"first",N("$text",2));
-addstrval(L("con"),"last",N("$text",3));
-if (N("gender",2))
-	addstrval(L("con"),"gender",N("gender",2));
+L.con = getconcept(G.text,"patient");
+addstrval(L.con,"name",phrasetext());
+addstrval(L.con,"first",N2.$text);
+addstrval(L.con,"last",N3.$text);
+if (N2.gender)
+	addstrval(L.con,"gender",N2.gender);
 
 @RULES
 _xNIL <-

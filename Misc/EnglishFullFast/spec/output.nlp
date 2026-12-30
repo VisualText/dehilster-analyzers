@@ -8,7 +8,7 @@
 
 @CODE
 
-SaveKB("mykb.kbb",G("caps"),2);
-SaveKB("mykb.kbb",G("names"),2);
+SaveKB("mykb.kbb",G.caps,2);
+SaveKB("mykb.kbb",G.names,2);
 
 @@CODE

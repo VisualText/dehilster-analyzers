@@ -8,6 +8,6 @@
 
 @CODE
 
-SaveToKB(G("verbs"),"verbs");
+SaveToKB(G.verbs,"verbs");
 
 @@CODE

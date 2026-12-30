@@ -13,9 +13,9 @@
 <3,3> varz("name");
 
 @POST
-S("title") = N("$text",1);
-if (N(3))
-	S("agency") = N("$text",3);
+S.title = N1.$text;
+if (N3)
+	S.agency = N3.$text;
 group(2,3,"_agency");
 single();
 

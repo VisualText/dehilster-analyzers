@@ -8,6 +8,6 @@
 
 @CODE
 
-SaveKB("sentences.kbb",G("sentences"),2);
+SaveKB("sentences.kbb",G.sentences,2);
 
 @@CODE

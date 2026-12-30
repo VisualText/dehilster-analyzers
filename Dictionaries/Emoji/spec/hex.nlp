@@ -13,9 +13,9 @@
 <2,2> var("NOSP");
 
 @POST
-L("text") = str(N("$text",1)) + str(N("$text",2));
-if (strlength(L("text")) <= 5) {
-	if (IsHex(L("text")))
+L.text = str(N1.$text) + str(N2.$text);
+if (strlength(L.text) <= 5) {
+	if (IsHex(L.text))
 		single();
 }
 

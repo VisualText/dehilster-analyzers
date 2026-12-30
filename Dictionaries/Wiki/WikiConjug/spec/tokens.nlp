@@ -9,9 +9,9 @@
 @PATH _ROOT _LINE _conj _data
 
 @POST
-L("con") = MakeCountCon(X("con",3),"conj");
-addstrval(L("con"),"word",N("$text",2));
-X("conj",2)++;
+L.con = MakeCountCon(X3.con,"conj");
+addstrval(L.con,"word",N2.$text);
+X2.conj++;
 
 @RULES
 _conj <-

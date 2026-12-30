@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("title") = N("$text",2);
+S.title = N2.$text;
 single();
 
 @RULES
@@ -22,7 +22,7 @@ _title <-
 <1,1> vareq("num","1");
 
 @POST
-pnrename(N(4),"_pronome");
+pnrename(N4,"_pronome");
 single();
 
 @RULES

@@ -9,7 +9,7 @@
 @PATH _ROOT _body _para
 
 @POST
-if (X("type",3) == "monospace" && N("type",1) == "monospace") {
+if (X3.type == "monospace" && N1.type == "monospace") {
 	splice(1,1);
 }
 

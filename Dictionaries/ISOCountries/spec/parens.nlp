@@ -9,9 +9,9 @@
 @PATH _ROOT _LINE _countryText
 
 @POST
-L("text") = strtolower(N("$text",2));
-if (L("text") != "the") {
-	X("full",2) = L("text");
+L.text = strtolower(N2.$text);
+if (L.text != "the") {
+	X2.full = L.text;
 }
 single();
 

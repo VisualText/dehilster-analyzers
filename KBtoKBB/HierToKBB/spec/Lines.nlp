@@ -16,8 +16,8 @@ _BLANKLINE <-
     @@
 
 @POST
-S("num") = G("line number")++;
-S("text") = N("$text",1);
+S.num = G."line number"++;
+S.text = N1.$text;
 single();
 
 @RULES

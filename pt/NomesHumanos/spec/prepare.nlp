@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("genero",2) = strtolower(N("$text",1));
+X2.genero = strtolower(N1.$text);
 
 @RULES
 _xNIL <-
@@ -17,7 +17,7 @@ _xNIL <-
 	@@
 
 @POST
-X("nome",2) = strtolower(N("$text",1));
+X2.nome = strtolower(N1.$text);
 
 @RULES
 _xNIL <-

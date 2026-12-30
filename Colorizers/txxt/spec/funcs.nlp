@@ -8,9 +8,9 @@
 
 @DECL
 
-AddTag(L("node"),L("color")) {
-    G("out") << "<span class=\"" << L("color") << "\">";
-    G("out") << pnvar(L("node"),"text") << "</span>";
+AddTag(L.node,L.color) {
+    G.out << "<span class=\"" << L.color << "\">";
+    G.out << pnvar(L.node,"text") << "</span>";
 }
 
 @@DECL

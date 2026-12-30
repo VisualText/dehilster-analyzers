@@ -9,7 +9,7 @@
 @PATH _ROOT _paragraph _sentence
 
 @POST
-S("title") = N("$text",3);
+S.title = N3.$text;
 single();
 
 @RULES

@@ -9,8 +9,8 @@
 @PATH _ROOT _tld
 
 @POST
-X("con",2) = getconcept(G("tld"),N("$text",4));
-addstrval(X("con",2),"sub",N("$text",2));
+X2.con = getconcept(G.tld,N4.$text);
+addstrval(X2.con,"sub",N2.$text);
 
 @RULES
 _xNIL <-
@@ -22,7 +22,7 @@ _xNIL <-
 	@@
 
 @POST
-X("con",2) = getconcept(G("tld"),N("$text",2));
+X2.con = getconcept(G.tld,N2.$text);
 
 @RULES
 _xNIL <-

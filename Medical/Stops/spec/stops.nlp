@@ -9,10 +9,10 @@
 @NODES _LINE
 
 @POST
-L("text") = N("$text",2);
-L("text") = strsubst(L("text"),"\\\'","''");
-L("text") = strsubst(L("text")," ",0);
-"stops.sql" << "insert into Stop_Words values ('" << L("text") << "')\n";
+L.text = N2.$text;
+L.text = strsubst(L.text,"\\\'","''");
+L.text = strsubst(L.text," ",0);
+"stops.sql" << "insert into Stop_Words values ('" << L.text << "')\n";
 
 @RULES
 _xNIL <-

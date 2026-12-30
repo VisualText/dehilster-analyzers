@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-NumberType(N(1),num(N("$text")));
+NumberType(N1,num(N.$text));
 
 @RULES
 _xNIL <-

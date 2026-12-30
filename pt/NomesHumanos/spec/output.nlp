@@ -9,10 +9,10 @@
 @NODES _ROOT
 
 @POST
-L("gen") = "f";
-if (N("genero") == "masculinos")
-	L("gen") = "m";
-"pt-nomes.dict" << N("nome") << " genero=\"" << L("gen") << "\" pessoa=1\n";
+L.gen = "f";
+if (N.genero == "masculinos")
+	L.gen = "m";
+"pt-nomes.dict" << N.nome << " genero=\"" << L.gen << "\" pessoa=1\n";
 
 @RULES
 _xNIL <-

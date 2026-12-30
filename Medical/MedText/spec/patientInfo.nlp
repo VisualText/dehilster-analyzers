@@ -9,21 +9,21 @@
 @NODES _ROOT
 
 @POST
-if (N("text header",1)) {
-	if (N("header",1) == "Patient Name") {
-		pnrename(N(1),"_patientName");
-	} else if (N("header",1) == "Date of Admission") {
-		pnrename(N(1),"_patientDate");
-		N("type",1) = "admission";
-	} else if (N("header",1) == "Date of Discharge") {
-		pnrename(N(1),"_patientDate");
-		N("type",1) = "discharge";
-	} else if (N("header",1) == "Birthdate") {
-		pnrename(N(1),"_patientDate");
-		N("type",1) = "birthdate";
-	} else if (N("header",1) == "Reason for Admission") {
-		pnrename(N(1),"_reasonForAdmission");
-		addstrval(G("text"),"reason",N("text",1));
+if (N1."text header") {
+	if (N1.header == "Patient Name") {
+		pnrename(N1,"_patientName");
+	} else if (N1.header == "Date of Admission") {
+		pnrename(N1,"_patientDate");
+		N1.type = "admission";
+	} else if (N1.header == "Date of Discharge") {
+		pnrename(N1,"_patientDate");
+		N1.type = "discharge";
+	} else if (N1.header == "Birthdate") {
+		pnrename(N1,"_patientDate");
+		N1.type = "birthdate";
+	} else if (N1.header == "Reason for Admission") {
+		pnrename(N1,"_reasonForAdmission");
+		addstrval(G.text,"reason",N1.text);
 	}
 }
 

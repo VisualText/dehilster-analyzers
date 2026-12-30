@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("con",2) = getconcept(G("words"),N("$text",1));
+X2.con = getconcept(G.words,N1.$text);
 group(1,1,"_word");
 group(6,6,"_conj");
 

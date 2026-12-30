@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("pos") = N("$text",2);
-S("con") = getconcept(G("funcs"),N("$text",2));
+S.pos = N2.$text;
+S.con = getconcept(G.funcs,N2.$text);
 single();
 
 @RULES

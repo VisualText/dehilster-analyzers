@@ -8,9 +8,9 @@
 
 @CODE
 
-G("vocab") << "\n";
+G.vocab << "\n";
 
-closefile(G("debug"));
-closefile(G("vocab"));
+closefile(G.debug);
+closefile(G.vocab);
 
 @@CODE

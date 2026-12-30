@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("people"),2);
+DisplayKB(G.people,2);
 
 @@CODE

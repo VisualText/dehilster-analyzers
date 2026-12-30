@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("body"),0);
+DisplayKB(G.body,0);
 
 @@CODE

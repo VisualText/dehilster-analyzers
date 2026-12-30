@@ -9,13 +9,13 @@
 @PATH _ROOT _LINE _countryText
 
 @POST
-L("country") = N("$text");
-L("country") = strsubst(L("country"),"[",0);
-L("country") = strsubst(L("country"),"]",0);
-X("country",2) = L("country");
-X("con",2) = getconcept(G("countries"),L("country"));
-if (X("full",2))
-	addstrval(X("con",2),"full",X("full",2));
+L.country = N.$text;
+L.country = strsubst(L.country,"[",0);
+L.country = strsubst(L.country,"]",0);
+X2.country = L.country;
+X2.con = getconcept(G.countries,L.country);
+if (X2.full)
+	addstrval(X2.con,"full",X2.full);
 single();
 
 @RULES

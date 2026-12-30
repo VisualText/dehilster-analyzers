@@ -8,7 +8,7 @@
 
 @CODE
 
-G("output") = G("$inputhead") + ".kbb";
-G("kb") = makeconcept(findroot(),"kb");
+G.output = G.$inputhead + ".kbb";
+G.kb = makeconcept(findroot(),"kb");
 
 @@CODE

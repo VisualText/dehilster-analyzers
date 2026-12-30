@@ -8,8 +8,8 @@
 
 @DECL
 
-LookUpPhrases(L("node")) {
-    L("this") = 1;
+LookUpPhrases(L.node) {
+    L.this = 1;
 }
 
 @@DECL

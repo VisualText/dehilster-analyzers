@@ -9,8 +9,8 @@
 @PATH _ROOT _paragraph _sentence
 
 @POST
-L("text") = strtolower(N("$text"));
-if (strlength(L("text")) > 1 && !N("functword")) {
+L.text = strtolower(N.$text);
+if (strlength(L.text) > 1 && !N.functword) {
 	single();
 }
 

@@ -8,11 +8,11 @@
 
 @CODE
 
-G("filepath") = G("$kbpath") + "\\" + "en-surnames.dict";
-L("type") = "app";
-if (!G("$isdirrun") || G("$isfirstfile"))
-	G("file") = openfile(G("filepath"));
+G.filepath = G.$kbpath + "\\" + "en-surnames.dict";
+L.type = "app";
+if (!G.$isdirrun || G.$isfirstfile)
+	G.file = openfile(G.filepath);
 else
-	G("file") = openfile(G("filepath"),"app");
+	G.file = openfile(G.filepath,"app");
 
 @@CODE

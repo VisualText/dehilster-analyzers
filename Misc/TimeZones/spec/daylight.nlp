@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("daylight",2) = strtolower(N("$text",7));
+X2.daylight = strtolower(N7.$text);
 group(3,8,"_daylight");
 
 @RULES

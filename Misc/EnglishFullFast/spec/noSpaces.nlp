@@ -13,9 +13,9 @@
 <3,3> numrange(1,31);
 <5,5> numrange(1900,2050);
 @POST
-	S("month") = num(N("$text",1));
-	S("day") = num(N("$text",3));
-	S("year") = num(N("$text",5));
+	S.month = num(N1.$text);
+	S.day = num(N3.$text);
+	S.year = num(N5.$text);
 	single();
 @RULES
 _date <-
@@ -27,7 +27,7 @@ _date <-
 	@@
 
 @POST
-	S("value") = N("$text",2) + N("$text",4) + N("$text",6) + "." + N("$text",8);
+	S.value = N2.$text + N4.$text + N6.$text + "." + N8.$text;
 	single();
 @RULES
 _money <-
@@ -42,7 +42,7 @@ _money <-
 	@@
 
 @POST
-	S("value") = N("$text",2) + N("$text",4) + "." + N("$text",6);
+	S.value = N2.$text + N4.$text + "." + N6.$text;
 	single();
 @RULES
 _money <-
@@ -55,7 +55,7 @@ _money <-
 	@@
 
 @POST
-	S("value") = N("$text",2) + "." + N("$text",4);
+	S.value = N2.$text + "." + N4.$text;
 	single();
 @RULES
 _money <-
@@ -66,7 +66,7 @@ _money <-
 	@@
 
 @POST
-	S("value") = N("$text",1);
+	S.value = N1.$text;
 	single();		
 @RULES
 _money <-
@@ -75,7 +75,7 @@ _money <-
 	@@
 
 @POST
-	S("numeric") = num(N("numeric",1)) + num(N("numeric",3));
+	S.numeric = num(N1.numeric) + num(N3.numeric);
 	single();		
 @RULES
 _number <-

@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-if (N("$text",2))
-	S("text") = strsubst(N("$text",2),"'"," \\\' ");
+if (N2.$text)
+	S.text = strsubst(N2.$text,"'"," \\\' ");
 single();
 
 @RULES

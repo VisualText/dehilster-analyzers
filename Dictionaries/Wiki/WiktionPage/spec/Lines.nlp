@@ -16,7 +16,7 @@ _BLANKLINE <-
     @@
 
 @POST
-S("num") = G("line count")++;
+S.num = G."line count"++;
 single();
 
 @RULES

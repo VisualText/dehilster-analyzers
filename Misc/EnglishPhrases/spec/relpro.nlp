@@ -14,10 +14,10 @@
 @NODES _ROOT
 
 @CHECK
-	if (!(N("relpro",2) || N("$text",2) == "that" || N("$text",2) == "That"))
+	if (!(N2.relpro || N2.$text == "that" || N2.$text == "That"))
 		fail();
 @POST
-	pnrename(N(2),"_relpro");
+	pnrename(N2,"_relpro");
 @RULES
 _xNIL <-
 	_noun	### (1) the antecedent noun

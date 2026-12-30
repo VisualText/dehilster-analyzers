@@ -10,7 +10,7 @@
 
 @POST
 group(2,2,"_data");
-X("count",2)++;
+X2.count++;
 
 @RULES
 _xNIL <-
@@ -30,7 +30,7 @@ _xNIL <-
 
 @POST
 group(1,1,"_data");
-X("count",2)++;
+X2.count++;
 
 @RULES
 _xNIL <-

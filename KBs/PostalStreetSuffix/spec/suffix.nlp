@@ -11,7 +11,7 @@
 @PRE
 	<2,2> uppercase();
 @POST
-	X("suffix",2) = strtolower(N("$text",2));
+	X2.suffix = strtolower(N2.$text);
 @RULES
 _xNIL <-
 	\>

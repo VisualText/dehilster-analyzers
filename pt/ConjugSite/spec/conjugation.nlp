@@ -9,20 +9,20 @@
 @PATH _ROOT _titleZone _tenseZone
 
 @POST
-L("title") = X("title",2);
-L("tense") = X("tense",3);
-if (L("tense") == "Infinitivo Pessoal"
-	|| L("tense") == "Imperativo Negativo"
-	|| L("tense") == "Imperativo Afirmativo
+L.title = X2.title;
+L.tense = X3.tense;
+if (L.tense == "Infinitivo Pessoal"
+	|| L.tense == "Imperativo Negativo"
+	|| L.tense == "Imperativo Afirmativo
  	) {
 
-	S("person") = N("$text",8);
-	S("conjug") = N("$text",5);
+	S.person = N8.$text;
+	S.conjug = N5.$text;
 	# "debug.txt" << "conjugation: " << S("person") << " " << S("conjug") << "\n";
 }
 else{
-	S("person") = N("$text",2);
-	S("conjug") = N("$text",5);
+	S.person = N2.$text;
+	S.conjug = N5.$text;
 	# "debug.txt" << "conjugation: " << S("person") << " " << S("conjug") << "\n";	
 }
 

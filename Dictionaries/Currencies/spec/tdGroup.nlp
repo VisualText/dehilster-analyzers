@@ -9,7 +9,7 @@
 @PATH _ROOT _trGroup _LINE
 
 @POST
-S("text") = N("text",2);
+S.text = N2.text;
 single();
 
 @RULES
@@ -20,7 +20,7 @@ _tdGroup <-
 	@@
 
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single();
 
 @RULES

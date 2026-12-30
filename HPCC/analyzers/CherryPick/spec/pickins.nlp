@@ -18,7 +18,7 @@
 # 	@@
 
 @POST
-G("out") << phrasetext() << "\n";
+G.out << phrasetext() << "\n";
 
 @RULES
 _xNIL <-

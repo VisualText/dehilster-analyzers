@@ -8,7 +8,7 @@
 
 @CODE
 
-L("path") = G("$apppath") + "\\input\\html\\" + G("$inputname") + ".html";
-G("out") = openfile(L("path"));
+L.path = G.$apppath + "\\input\\html\\" + G.$inputname + ".html";
+G.out = openfile(L.path);
 
 @@CODE

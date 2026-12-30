@@ -9,16 +9,16 @@
 @NODES _ROOT
 
 @POST
-"kb.txt" << conceptpath(G("part")) << "\n";
-"kb.txt" << G("last indent") << " " << N("indent") << " " << N("title") << "\n";
-while (G("last indent") && G("last indent") >= N("indent")) {
-	"kb.txt" << "  " << G("last indent") << " " << N("indent") << " <=======\n";
-	G("part") = up(G("part"));
-	G("last indent") = G("last indent") - 2;
+"kb.txt" << conceptpath(G.part) << "\n";
+"kb.txt" << G."last indent" << " " << N.indent << " " << N.title << "\n";
+while (G."last indent" && G."last indent" >= N.indent) {
+	"kb.txt" << "  " << G."last indent" << " " << N.indent << " <=======\n";
+	G.part = up(G.part);
+	G."last indent" = G."last indent" - 2;
 }
 
-G("part") = makeconcept(G("part"),N("title"));
-G("last indent") = N("indent");
+G.part = makeconcept(G.part,N.title);
+G."last indent" = N.indent;
 
 @RULES
 _xNIL <-

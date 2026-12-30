@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("tense") = N("tense",1);
+S.tense = N1.tense;
 single();
 
 @RULES

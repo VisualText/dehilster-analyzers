@@ -9,7 +9,7 @@
 @PATH _ROOT _LINE _indent
 
 @POST
-X("indent",2)++;
+X2.indent++;
 
 @RULES
 _xNIL <-

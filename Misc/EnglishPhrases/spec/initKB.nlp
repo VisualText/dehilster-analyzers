@@ -8,6 +8,6 @@
 
 @CODE
 
-G("sentences") = getconcept(findroot(),"sentences");
+G.sentences = getconcept(findroot(),"sentences");
 
 @@CODE

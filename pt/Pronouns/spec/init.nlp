@@ -8,6 +8,6 @@
 
 @CODE
 
-G("pronomes") = getconcept(findroot(),"pronomes");
+G.pronomes = getconcept(findroot(),"pronomes");
 
 @@CODE

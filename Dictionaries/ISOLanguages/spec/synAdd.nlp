@@ -9,7 +9,7 @@
 @PATH _ROOT _LINE _description _knownAs
 
 @POST
-addstrval(X("langcon",2),"synonym",strtolower(N("$text",1)));
+addstrval(X2.langcon,"synonym",strtolower(N1.$text));
 
 @RULES
 _xNIL <-

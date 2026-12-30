@@ -9,13 +9,13 @@
 @NODES _LINE
 
 @POST
-S("header") = N("$text",2);
-S("pos") = N("ps",2);
-X("header") = N("$text",2);
-X("up") = 1;
-S("level") = strlength(N("$text",1));
-if (S("level") > G("max header")) {
-	G("max header") = S("level");
+S.header = N2.$text;
+S.pos = N2.ps;
+X.header = N2.$text;
+X.up = 1;
+S.level = strlength(N1.$text);
+if (S.level > G."max header") {
+	G."max header" = S.level;
 }
 single();
 

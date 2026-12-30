@@ -18,8 +18,8 @@
 <5,5> var("state");
 
 @POST
-S("region") = N("$text",2) + " " + N("$text",3);
-S("state") = N("$text",5);
+S.region = N2.$text + " " + N3.$text;
+S.state = N5.$text;
 single();
 
 @RULES
@@ -39,7 +39,7 @@ _residentOf <-
 <4,4> var("state");
 
 @POST
-S("count") = N("$text",4);
+S.count = N4.$text;
 single();
 
 @RULES
@@ -58,9 +58,9 @@ _location <-
 <6,6> var("country");
 
 @POST
-S("city") = N("$text",2);
-S("state") = N("$text",4);
-S("country") = N("$text",6);
+S.city = N2.$text;
+S.state = N4.$text;
+S.country = N6.$text;
 single();
 
 @RULES
@@ -77,8 +77,8 @@ _residentOf <-
 <4,4> var("country");
 
 @POST
-S("city") = N("$text",2);
-S("country") = N("$text",4);
+S.city = N2.$text;
+S.country = N4.$text;
 single();
 
 @RULES
@@ -97,9 +97,9 @@ _residentOf <-
 <4,4> var("state");
 
 @POST
-S("city") = N("$text",2);
-S("state") = N("$text",4);
-if (N("all",1)) S("all") = 1;
+S.city = N2.$text;
+S.state = N4.$text;
+if (N1.all) S.all = 1;
 single();
 
 @RULES
@@ -114,7 +114,7 @@ _residentOf <-
 <2,2> var("state");
 
 @POST
-S("state") = N("$text",2);
+S.state = N2.$text;
 single();
 
 @RULES

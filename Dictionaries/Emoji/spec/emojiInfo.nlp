@@ -9,11 +9,11 @@
 @PATH _ROOT _group _subgroup _LINE
 
 @POST
-if (X("con",4))
-	addstrval(X("con",4),"hex",N("$text",1));
+if (X4.con)
+	addstrval(X4.con,"hex",N1.$text);
 @RULES _xNIL <-_hex	@@
 
 @POST
-if (X("con",4))
-	addstrval(X("con",4),"type",N("type",1));
+if (X4.con)
+	addstrval(X4.con,"type",N1.type);
 @RULES _xNIL <-_qualified	@@

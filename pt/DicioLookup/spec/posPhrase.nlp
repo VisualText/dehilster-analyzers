@@ -9,7 +9,7 @@
 @PATH _ROOT _posText
 
 @POST
-AddWordAttrs(N("$text",1));
+AddWordAttrs(N1.$text);
 single();
 
 @RULES

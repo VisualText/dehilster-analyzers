@@ -8,6 +8,6 @@
 
 @CODE
 
-G("parse") = getconcept(findroot(),"parse");
+G.parse = getconcept(findroot(),"parse");
 
 @@CODE

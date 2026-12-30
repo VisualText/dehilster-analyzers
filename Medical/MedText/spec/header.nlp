@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_header");
-pnmakevar(X(2),"text",N("text",2));
+pnrename(X2,"_header");
+pnmakevar(X2,"text",N2.text);
 
 @RULES
 _xNIL <-

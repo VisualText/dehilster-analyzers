@@ -8,22 +8,22 @@
 
 @DECL
 
-AddDate(L("node")) {
-    L("con") = MakeCountConPad(G("datetimes"),"date",3);
-    CopyPNAttrsToCon(L("node"),L("con"));
+AddDate(L.node) {
+    L.con = MakeCountConPad(G.datetimes,"date",3);
+    CopyPNAttrsToCon(L.node,L.con);
 }
 
-AddTime(L("node")) {
-    L("con") = MakeCountCon(G("datetimes"),"time");
-    CopyPNAttrsToCon(L("node"),L("con"));
+AddTime(L.node) {
+    L.con = MakeCountCon(G.datetimes,"time");
+    CopyPNAttrsToCon(L.node,L.con);
 }
 
-CopyPNAttrsToCon(L("node"),L("con")) {
-    L("attrs") = pnvarnames(L("node"));
-    while (L("attrs")[L("i")++]) {
-        L("attr") = L("attrs")[ L("i") ];
-        L("val") = pnvar(L("node"),L("attr"));
-        "debug" << "attr: " << L("attr") << " val: " << L("val") << "\n";
+CopyPNAttrsToCon(L.node,L.con) {
+    L.attrs = pnvarnames(L.node);
+    while (L.attrs[L.i++]) {
+        L.attr = L.attrs[ L.i ];
+        L.val = pnvar(L.node,L.attr);
+        "debug" << "attr: " << L.attr << " val: " << L.val << "\n";
         # L("type") = num(L("val"));
         # if (L("type")) {
         #     addnumval(L("con"),L("attr"),L("val"));
@@ -33,18 +33,18 @@ CopyPNAttrsToCon(L("node"),L("con")) {
     }
 }
 
-NumberType(L("node"),L("num")) {
-    if (L("num") >= 1 && L("num") <= 12) {
-        pnmakevar(L("node"),"month",1);
+NumberType(L.node,L.num) {
+    if (L.num >= 1 && L.num <= 12) {
+        pnmakevar(L.node,"month",1);
     }
-    if (L("num") >= 1 && L("num") <= 31) {
-        pnmakevar(L("node"),"day",1);
+    if (L.num >= 1 && L.num <= 31) {
+        pnmakevar(L.node,"day",1);
     }
-    if (L("num") >= 1900 && L("num") <= 2050) {
-        pnmakevar(L("node"),"year",1);
+    if (L.num >= 1900 && L.num <= 2050) {
+        pnmakevar(L.node,"year",1);
     }
-	if (L("num") >= 0 && L("num") <= 99) {
-        pnmakevar(L("node"),"year",1);
+	if (L.num >= 0 && L.num <= 99) {
+        pnmakevar(L.node,"year",1);
     }
 }
 

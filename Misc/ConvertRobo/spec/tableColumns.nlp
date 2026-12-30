@@ -9,7 +9,7 @@
 @PATH _ROOT _body _table
 
 @POST
-X("columns",3) = N("columns",1);
+X3.columns = N1.columns;
 
 @RULES
 _xNIL <-

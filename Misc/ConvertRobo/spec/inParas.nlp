@@ -9,7 +9,7 @@
 @PATH _ROOT _body _para
 
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single();
 
 @RULES
@@ -20,8 +20,8 @@ _bold <-
 	@@
 
 @POST
-S("href") = strsubst(N("href",1),".htm",".md");
-S("text") = N("$text",2);
+S.href = strsubst(N1.href,".htm",".md");
+S.text = N2.$text;
 single();
 
 @RULES

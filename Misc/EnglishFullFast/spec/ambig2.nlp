@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-	L("text") = N("$text",2);
-	if (strendswith(L("text"),"ing") && N("verb",2) && N("noun",2)) {
-		pnrename(N(2),"_noun");
+	L.text = N2.$text;
+	if (strendswith(L.text,"ing") && N2.verb && N2.noun) {
+		pnrename(N2,"_noun");
 	}
 @RULES
 _xNIL <-

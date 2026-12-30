@@ -8,17 +8,17 @@
 
 @CODE
 
-if (G("$isdirrun")) {
-    L("write") = "app";
+if (G.$isdirrun) {
+    L.write = "app";
 } else {
-    L("write") = "w";
+    L.write = "w";
 }
 
-L("debugpath") = G("$kbpath") + "debug.txt";
-G("debug") = openfile(L("debugpath"),L("write"));
+L.debugpath = G.$kbpath + "debug.txt";
+G.debug = openfile(L.debugpath,L.write);
 
-L("vocab") = G("$kbpath") + "vocab.dictt";
+L.vocab = G.$kbpath + "vocab.dictt";
 # L("vocab") = "vocab.dict";
-G("vocab") = openfile(L("vocab"),"app");
+G.vocab = openfile(L.vocab,"app");
 
 @@CODE

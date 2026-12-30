@@ -16,7 +16,7 @@
 <1,1> var("day");
 
 @POST
-N("weekday") = N("$text",1);
+N.weekday = N1.$text;
 listadd(3,1);
 
 @RULES
@@ -35,7 +35,7 @@ _xNIL <-
 <1,1> length(4);
 
 @POST
-S("year") = num(N("$text",1));
+S.year = num(N1.$text);
 single();
 
 @RULES

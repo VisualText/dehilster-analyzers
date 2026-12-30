@@ -9,11 +9,11 @@
 @PATH _ROOT _body _span _spanStart
 
 @POST
-if (!pnvar(X(3),N("$text",1))) {
-	pnmakevar(X(3),N("$text",1),1);
+if (!pnvar(X3,N1.$text)) {
+	pnmakevar(X3,N1.$text,1);
 }
-if (!pnvar(X(4),"SP") && pnvar(X(4),"SP")) {
-	pnmakevar(X(3),"SP",pnvar(X(4),"SP"));
+if (!pnvar(X4,"SP") && pnvar(X4,"SP")) {
+	pnmakevar(X3,"SP",pnvar(X4,"SP"));
 }
 
 @RULES

@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-G("filename") = N("pos") + ".dict";
-G("filename") << N("word") << " pos=" << N("pos") << "\n";
+G.filename = N.pos + ".dict";
+G.filename << N.word << " pos=" << N.pos << "\n";
 
 @RULES
 _xNIL <-

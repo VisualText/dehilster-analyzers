@@ -10,7 +10,7 @@
 
 @POST
 single();
-S("len") = PnCount(N(2));
+S.len = PnCount(N2);
 
 @RULES
 _indent <-

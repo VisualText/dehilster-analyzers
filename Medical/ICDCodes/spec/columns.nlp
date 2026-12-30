@@ -10,31 +10,31 @@
 
 @POST
 
-L("text") = N("$raw",1);
-N("number",1) = strtrim(strpiece(L("text"),0,4));
-N("code",1) = strtrim(strpiece(L("text"),6,13));
-N("header",1) = strtrim(strpiece(L("text"),14,14));
-N("descr",1) = strtrim(strpiece(L("text"),16,76));
-N("description") = strtrim(strpiece(L("text"),77,strlength(L("text"))-1));
+L.text = N1.$raw;
+N1.number = strtrim(strpiece(L.text,0,4));
+N1.code = strtrim(strpiece(L.text,6,13));
+N1.header = strtrim(strpiece(L.text,14,14));
+N1.descr = strtrim(strpiece(L.text,16,76));
+N.description = strtrim(strpiece(L.text,77,strlength(L.text)-1));
 
 # Parent logic
-L("len") = findconcept(G("codes"),str(strlength(N("code"))));
-replaceval(L("len"),"code",N("code"));
-L("parent") = findconcept(G("codes"),str(strlength(N("code"))-1));
-if (L("parent")) {
-	L("parent code") = strval(L("parent"),"code");
+L.len = findconcept(G.codes,str(strlength(N.code)));
+replaceval(L.len,"code",N.code);
+L.parent = findconcept(G.codes,str(strlength(N.code)-1));
+if (L.parent) {
+	L."parent code" = strval(L.parent,"code");
 }
 
-"icd10.csv" << N("code",1) << "," << L("parent code") << "," << N("header",1) << "," << N("descr",1) << "," << N("description") << "\n";
+"icd10.csv" << N1.code << "," << L."parent code" << "," << N1.header << "," << N1.descr << "," << N.description << "\n";
 
-L("descr") = strsubst(N("description"),"'","''");
-if (L("parent code")) {
-	"icd10.sql" << "insert into ICD_code (code,parent_code,description) values ('" << N("code",1) << "','" << L("parent code") << "','" << L("descr") << "');\n";
+L.descr = strsubst(N.description,"'","''");
+if (L."parent code") {
+	"icd10.sql" << "insert into ICD_code (code,parent_code,description) values ('" << N1.code << "','" << L."parent code" << "','" << L.descr << "');\n";
 } else {
-	"icd10.sql" << "insert into ICD_code (code,description) values ('" << N("code",1) << "','" << L("descr") << "');\n";
+	"icd10.sql" << "insert into ICD_code (code,description) values ('" << N1.code << "','" << L.descr << "');\n";
 }
 
-G("code") = N("code",1);
+G.code = N1.code;
 
 @RULES
 _xNIL <-

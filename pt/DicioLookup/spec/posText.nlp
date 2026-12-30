@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-pnrename(N(2),"_posText");
+pnrename(N2,"_posText");
 
 @RULES
 _xNIL <-
@@ -18,8 +18,8 @@ _xNIL <-
 	@@
 
 @POST
-AddVerbAttrs(N("$text",3));
-pnrename(N(3),"_verbo");
+AddVerbAttrs(N3.$text);
+pnrename(N3,"_verbo");
 
 @RULES
 _xNIL <-

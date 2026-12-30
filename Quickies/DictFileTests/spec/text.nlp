@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-makeconcept(G("kb"),N("$text",1))
+makeconcept(G.kb,N1.$text)
 
 @RULES
 _xNIL <-

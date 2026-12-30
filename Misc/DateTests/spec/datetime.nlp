@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_testdate");
-"textdates.txt" << N("$text",2) << "\n";
+pnrename(X2,"_testdate");
+"textdates.txt" << N2.$text << "\n";
 
 @RULES
 _xNIL <-

@@ -8,9 +8,9 @@
 
 @DECL
 
-AddTLD(L("tld"),L("node")) {
-    L("con") = getconcept(G("tld"),pnvar(L("tld"),"$text"));
-    addstrval(L("con"),"sub",pnvar(L("node"),"$text"));
+AddTLD(L.tld,L.node) {
+    L.con = getconcept(G.tld,pnvar(L.tld,"$text"));
+    addstrval(L.con,"sub",pnvar(L.node,"$text"));
 }
 
 @@DECL

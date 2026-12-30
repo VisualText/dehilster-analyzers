@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-	if (N("verb",3) && N("noun",3)) {
-		pnrename(N(3),"_noun");
+	if (N3.verb && N3.noun) {
+		pnrename(N3,"_noun");
 	}
 @RULES
 _xNIL <-
@@ -20,8 +20,8 @@ _xNIL <-
 	@@
 
 @POST
-	if (N("verb",2) && N("noun",2)) {
-		pnrename(N(2),"_noun");
+	if (N2.verb && N2.noun) {
+		pnrename(N2,"_noun");
 	}
 @RULES
 _xNIL <-
@@ -30,8 +30,8 @@ _xNIL <-
 	@@
 
 	@POST
-	if (N("prep",1) && N("noun",1)) {
-		pnrename(N(1),"_prep");
+	if (N1.prep && N1.noun) {
+		pnrename(N1,"_prep");
 	}
 @RULES
 _xNIL <-

@@ -8,8 +8,8 @@
 
 @CODE
 
-if (G("$islastfile") || !G("$isdirrun")) {
-    SaveKB("words.kbb",G("words"),2);
+if (G.$islastfile || !G.$isdirrun) {
+    SaveKB("words.kbb",G.words,2);
 }
 
 @@CODE

@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-PathToConcept(G("kb"),N("con"));
+PathToConcept(G.kb,N.con);
 
 @RULES
 _xNIL <-	

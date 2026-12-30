@@ -9,9 +9,9 @@
 @PATH _ROOT _pos _brackets
 
 @POST
-L("word") = strsubst(N("$text"),"\"",0);
-if (L("word"))
-	makeconcept(X("con",2),L("word"));
+L.word = strsubst(N.$text,"\"",0);
+if (L.word)
+	makeconcept(X2.con,L.word);
 single();
 
 @RULES

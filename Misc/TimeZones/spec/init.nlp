@@ -8,10 +8,10 @@
 
 @CODE
 
-G("out") = "timezones.dict";
-G("out") << "# Timezone Abbreviations\n";
-G("kb") = "timezones.kbb";
-G("kb") << "# Timezone Abbreviations\n";
-G("timezones") = getconcept(findroot(),"timeszones");
+G.out = "timezones.dict";
+G.out << "# Timezone Abbreviations\n";
+G.kb = "timezones.kbb";
+G.kb << "# Timezone Abbreviations\n";
+G.timezones = getconcept(findroot(),"timeszones");
 
 @@CODE

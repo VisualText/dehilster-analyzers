@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-L("num") = num(N("$text",1));
-S("zulu") = L("num");
+L.num = num(N1.$text);
+S.zulu = L.num;
 single();
 
 @RULES
@@ -20,7 +20,7 @@ _zulu <-
 	@@
 
 @POST
-S("zulu") = 0;
+S.zulu = 0;
 group(2,2,"_zulu");
 
 @RULES

@@ -8,18 +8,18 @@
 
 @CODE
 
-SaveKB("tld.kbb",G("tld"),2);
+SaveKB("tld.kbb",G.tld,2);
 
-L("dict") = "tld.dict";
-L("tld") = down(G("tld"));
-while (L("tld")) {
-    L("dict") << conceptname(L("tld")) << " tld=1\n";
-    L("subs") = findvals(L("tld"),"sub");
-    while (L("subs")) {
-        L("dict") << getstrval(L("subs")) << " tdl=" << QuoteIfNeeded(conceptname(L("tld"))) << " sub=1\n";
-        L("subs") = nextval(L("subs"));
+L.dict = "tld.dict";
+L.tld = down(G.tld);
+while (L.tld) {
+    L.dict << conceptname(L.tld) << " tld=1\n";
+    L.subs = findvals(L.tld,"sub");
+    while (L.subs) {
+        L.dict << getstrval(L.subs) << " tdl=" << QuoteIfNeeded(conceptname(L.tld)) << " sub=1\n";
+        L.subs = nextval(L.subs);
     }
-    L("tld") = next(L("tld"));
+    L.tld = next(L.tld);
 }
 
 @@CODE
