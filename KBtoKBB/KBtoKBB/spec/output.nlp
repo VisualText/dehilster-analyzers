@@ -13,8 +13,8 @@
 <3,3> var("con");
 
 @POST
-L("con") = PathToConcept(G("kb"),N("$text",1));
-addstrval(L("con"),N("con",3),N("con",5));
+L.con = PathToConcept(G.kb,N1.$text);
+addstrval(L.con,N3.con,N5.con);
 
 @RULES
 _xNIL <-

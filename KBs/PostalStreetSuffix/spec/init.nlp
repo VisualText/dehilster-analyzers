@@ -8,6 +8,6 @@
 
 @CODE
 
-G("suffix") = getconcept(findroot(),"suffix");
+G.suffix = getconcept(findroot(),"suffix");
 
 @@CODE

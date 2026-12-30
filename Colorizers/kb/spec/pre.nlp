@@ -8,6 +8,6 @@
 
 @CODE
 
-G("out") << "<pre>\n";
+G.out << "<pre>\n";
 
 @@CODE

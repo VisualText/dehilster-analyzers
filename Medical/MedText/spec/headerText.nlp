@@ -10,8 +10,8 @@
 
 @POST
 group(3,3,"_text");
-X("text header",2) = 1;
-X("text",2) = N("$text",3);
+X2."text header" = 1;
+X2.text = N3.$text;
 
 @RULES
 _xNIL <-

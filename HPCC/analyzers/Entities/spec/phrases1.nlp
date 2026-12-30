@@ -9,9 +9,9 @@
 @PATH _ROOT _paragraph _sentence
 
 @POST
-S("region") = N("$text",2);
-if (N("city",3)) S("city") = N("city",3);
-if (N("state",3)) S("state") = N("state",3);
+S.region = N2.$text;
+if (N3.city) S.city = N3.city;
+if (N3.state) S.state = N3.state;
 single();
 
 @RULES

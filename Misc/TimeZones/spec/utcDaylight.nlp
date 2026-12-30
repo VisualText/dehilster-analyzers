@@ -9,13 +9,13 @@
 @NODES _LINE
 
 @POST
-L("daylight") = X("daylight",2);
-if (L("daylight")) {
-	L("con") = getconcept(G("timezones"),L("daylight"));
-	L("day") = makeconcept(L("con"),"daylight");
-	addnumval(L("day"),"hour",pnvar(N(1),"hour"));
-	addnumval(L("day"),"min",pnvar(N(1),"min"));
-	addstrval(L("day"),"sign",pnvar(N(1),"sign"));
+L.daylight = X2.daylight;
+if (L.daylight) {
+	L.con = getconcept(G.timezones,L.daylight);
+	L.day = makeconcept(L.con,"daylight");
+	addnumval(L.day,"hour",pnvar(N1,"hour"));
+	addnumval(L.day,"min",pnvar(N1,"min"));
+	addstrval(L.day,"sign",pnvar(N1,"sign"));
 }
 
 @RULES

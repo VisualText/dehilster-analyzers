@@ -9,7 +9,7 @@
 @PATH _ROOT _tdOpen
 
 @POST
-	X("rowspan",2) = N("$text",4);
+	X2.rowspan = N4.$text;
 	single();
 @RULES
 _rowspan <-

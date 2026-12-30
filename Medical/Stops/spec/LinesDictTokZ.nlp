@@ -21,7 +21,7 @@ _LINE <-
 <2,2> varz("NL");
 
 @POST
-S("NL") = N("NL",1);
+S.NL = N1.NL;
 single();
 
 @RULES

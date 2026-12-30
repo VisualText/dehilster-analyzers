@@ -9,8 +9,8 @@
 @PATH _ROOT _detailZone _LINE _value
 
 @POST
-L("detail") = X("detail",2);
-AddDetail(G("word"),L("detail"),N("$text",1),1);
+L.detail = X2.detail;
+AddDetail(G.word,L.detail,N1.$text,1);
 
 @RULES
 _xNIL <-

@@ -9,22 +9,22 @@
 @NODES _ROOT
 
 @POST
-	if (N("pos num") > 1) {
-		pncopyvars(N(1));
+	if (N."pos num" > 1) {
+		pncopyvars(N1);
 		single();
-	} else if (N("noun")) {
+	} else if (N.noun) {
 		group(1,1,"_noun");
-	} else if (N("verb")) {
+	} else if (N.verb) {
 		group(1,1,"_verb");
-	} else if (N("det")) {
+	} else if (N.det) {
 		group(1,1,"_det");
-	} else if (N("adj")) {
+	} else if (N.adj) {
 		group(1,1,"_adj");
-	} else if (N("prep")) {
+	} else if (N.prep) {
 		group(1,1,"_prep");
-	} else if (N("pro")) {
+	} else if (N.pro) {
 		group(1,1,"_pro");
-	} else if (N("adv")) {
+	} else if (N.adv) {
 		group(1,1,"_adv");
 	}
 @RULES

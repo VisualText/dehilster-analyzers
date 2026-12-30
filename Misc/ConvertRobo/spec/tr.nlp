@@ -9,7 +9,7 @@
 @PATH _ROOT _body _table
 
 @POST
-X("rows",3)++;
+X3.rows++;
 single();
 
 @RULES

@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-	S("rowspan") = N("rowspan",1);
+	S.rowspan = N1.rowspan;
 	single();
 @RULES
 _td <-

@@ -12,7 +12,7 @@
 _context <- \_ root @@
 
 @POST
-if (N("constant",2)) {
+if (N2.constant) {
 	group(1,2,"_constant");
 } else {
 	group(1,2,"_concept");

@@ -13,10 +13,10 @@
 ###############################################
 
 @POST
-S("hour") = num(N("$text",1));
-S("min") = num(N("$text",3));
-S("sec") = num(N("$text",5));
-if (N(6)) S("am") = strpiece(pnname(N(6)),1,2);
+S.hour = num(N1.$text);
+S.min = num(N3.$text);
+S.sec = num(N5.$text);
+if (N6) S.am = strpiece(pnname(N6),1,2);
 single();
 
 @RULES
@@ -34,9 +34,9 @@ _time <-
 ###############################################
 
 @POST
-S("hour") = num(N("$text",1));
-S("min") = num(N("$text",3));
-if (N(4)) S("am") = strpiece(pnname(N(4)),1,2);
+S.hour = num(N1.$text);
+S.min = num(N3.$text);
+if (N4) S.am = strpiece(pnname(N4),1,2);
 single();
 
 @RULES

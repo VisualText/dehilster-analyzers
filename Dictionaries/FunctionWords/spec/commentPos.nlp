@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-addstrval(N("con",3),"comment",N("text",1));
-if (N(2))
-	addstrval(N("con",3),"comment",N("text",2));
+addstrval(N3.con,"comment",N1.text);
+if (N2)
+	addstrval(N3.con,"comment",N2.text);
 
 @RULES
 _xNIL <-

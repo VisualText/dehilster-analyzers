@@ -8,18 +8,18 @@
 
 @DECL
 
-IsHex(L("string")) {
-    L("len") = strlength(L("string"));
-    L("i") = 0;
-    while (L("i") < L("len")) {
-        L("c") = strpiece(L("string"),L("i"),L("i"));
-        if (!strcontainsnocase(L("c"),"abcdef") && !strcontainsnocase(L("c"),"1234567890")) {
+IsHex(L.string) {
+    L.len = strlength(L.string);
+    L.i = 0;
+    while (L.i < L.len) {
+        L.c = strpiece(L.string,L.i,L.i);
+        if (!strcontainsnocase(L.c,"abcdef") && !strcontainsnocase(L.c,"1234567890")) {
             "letters.txt" << " NOT HEX\n";
             return 0;
         } else {
             "letters.txt" << " ";
         }
-        L("i")++;
+        L.i++;
     }
     return 1;
 }

@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("country",2) = strtolower(strtrim(N("$text",1)));
+X2.country = strtolower(strtrim(N1.$text));
 
 @RULES
 _xNIL <-

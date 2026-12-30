@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("con") = MakeCountCon(G("emojis"),"group");
-addstrval(S("con"),"description",N("description",1));
+S.con = MakeCountCon(G.emojis,"group");
+addstrval(S.con,"description",N1.description);
 single();
 
 @RULES

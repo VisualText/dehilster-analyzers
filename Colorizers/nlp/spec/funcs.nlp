@@ -8,29 +8,29 @@
 
 @DECL
 
-AddTag(L("node"),L("class")) {
-    G("out") << "<span class=\"" << L("class") << "\">";
-    G("out") << pnvar(L("node"),"$text") << "</span>";
+AddTag(L.node,L.class) {
+    G.out << "<span class=\"" << L.class << "\">";
+    G.out << pnvar(L.node,"$text") << "</span>";
 }
 
-PnCount(L("node")) {
-	L("count") = 0;
-	L("child") = pndown(L("node"));
-	while (L("child")) {
-		L("count")++;
-		L("child") = pnnext(L("child"));
+PnCount(L.node) {
+	L.count = 0;
+	L.child = pndown(L.node);
+	while (L.child) {
+		L.count++;
+		L.child = pnnext(L.child);
 	}
-	return L("count");
+	return L.count;
 }
 
-RepeatStr(L("num"),L("str")) {
-    L("n") = 1;
-	L("spaces") = L("str");
-	while (L("n") < L("num")) {
-		L("spaces") = L("spaces") + L("str");
-		L("n")++;
+RepeatStr(L.num,L.str) {
+    L.n = 1;
+	L.spaces = L.str;
+	while (L.n < L.num) {
+		L.spaces = L.spaces + L.str;
+		L.n++;
 	}
-	return L("spaces");
+	return L.spaces;
 }
 
 @@DECL

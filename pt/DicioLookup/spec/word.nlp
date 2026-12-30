@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-G("word") = getconcept(G("words"),N("$text",2));
+G.word = getconcept(G.words,N2.$text);
 
 @RULES
 _xNIL <-

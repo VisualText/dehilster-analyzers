@@ -47,7 +47,7 @@ _lt <- \& lt \;		@@
 _gt <- \& gt \;		@@
 
 @POST
-S("SP") = N("SP",1);
+S.SP = N1.SP;
 single();
 @RULES
 _spanStart <-
@@ -61,7 +61,7 @@ _spanEnd <- \< \/ span \> 	@@
 _aEnd <- \< \/ a \> 	@@
 
 @POST
-S("href") = N("$text",6);
+S.href = N6.$text;
 single();
 @RULES
 _aStart <-
@@ -76,7 +76,7 @@ _aStart <-
 	@@
 
 @POST
-S("SP") = N("SP",1);
+S.SP = N1.SP;
 single();
 @RULES
 _quote <-

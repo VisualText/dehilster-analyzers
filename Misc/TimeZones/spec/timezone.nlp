@@ -9,22 +9,22 @@
 @NODES _LINE
 
 @POST
-L("con") = X("con",2);
-L("abbrev") = N("$text",2);
-L("descr") = N("$text",5);
-L("descrLower") = strtolower(N("$text",5));
-L("hour") = N("hour",7);
-L("min") = N("min",7);
-L("sign") = N("sign",7);
-addnumval(L("con"),"hour",num(L("hour")));
-addnumval(L("con"),"min",num(L("min")));
-addstrval(L("con"),"sign",L("sign"));
-addstrval(L("con"),"descr",L("descr"));
-if (strcontains("daylight",L("descrLower"))) {
-	addnumval(L("con"),"daylight",1);
+L.con = X2.con;
+L.abbrev = N2.$text;
+L.descr = N5.$text;
+L.descrLower = strtolower(N5.$text);
+L.hour = N7.hour;
+L.min = N7.min;
+L.sign = N7.sign;
+addnumval(L.con,"hour",num(L.hour));
+addnumval(L.con,"min",num(L.min));
+addstrval(L.con,"sign",L.sign);
+addstrval(L.con,"descr",L.descr);
+if (strcontains("daylight",L.descrLower)) {
+	addnumval(L.con,"daylight",1);
 }
-else if (strcontains("standard",L("descrLower"))) {
-	addnumval(L("con"),"standard",1);
+else if (strcontains("standard",L.descrLower)) {
+	addnumval(L.con,"standard",1);
 }
 
 @RULES

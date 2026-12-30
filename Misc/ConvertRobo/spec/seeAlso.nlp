@@ -12,15 +12,15 @@
 <1,1> var("see also");
 
 @POST
-L("node") = pnnext(N(1));
-L("stop") = 0;
-while (L("node") && !L("stop")) {
-	if (pnname(L("node")) == "_para") {
-		pnmakevar(L("node"),"see also",1);
+L.node = pnnext(N1);
+L.stop = 0;
+while (L.node && !L.stop) {
+	if (pnname(L.node) == "_para") {
+		pnmakevar(L.node,"see also",1);
 	} else {
-		L("stop") = 1;
+		L.stop = 1;
 	}
-	L("node") = pnnext(L("node"));
+	L.node = pnnext(L.node);
 }
 
 @RULES

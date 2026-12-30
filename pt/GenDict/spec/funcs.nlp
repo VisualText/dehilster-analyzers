@@ -8,8 +8,8 @@
 
 @DECL
 
-OutputWord(L("out"),L("word"),L("inf")) {
-    L("out") << L("word") << " verb=1 root=" << L("inf") << "\n";
+OutputWord(L.out,L.word,L.inf) {
+    L.out << L.word << " verb=1 root=" << L.inf << "\n";
 }
 
 @@DECL

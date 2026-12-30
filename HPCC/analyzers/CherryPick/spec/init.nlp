@@ -8,12 +8,12 @@
 
 @CODE
 
-L("filename") = G("$apppath") + "\\input\\pickins.txt";
-"debug.txt" << L("filename") << "\n";
-if (!G("$isdirrun") || G("$isfirstfile")) {
-	G("out") = openfile(L("filename"));
+L.filename = G.$apppath + "\\input\\pickins.txt";
+"debug.txt" << L.filename << "\n";
+if (!G.$isdirrun || G.$isfirstfile) {
+	G.out = openfile(L.filename);
 } else {
-	G("out") = openfile(L("filename"),"app");
+	G.out = openfile(L.filename,"app");
 }
 
 @@CODE

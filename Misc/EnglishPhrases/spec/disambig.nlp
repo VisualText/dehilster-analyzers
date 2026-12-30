@@ -27,10 +27,10 @@
 #    (Catches words like "before" that are usually prepositions.)
 ###############################################
 @CHECK
-	if (!(N("prep",1) && (IsType(N(2),"_det") || IsType(N(2),"_pron"))))
+	if (!(N1.prep && (IsType(N2,"_det") || IsType(N2,"_pron"))))
 		fail();
 @POST
-	pnrename(N(1),"_prep");
+	pnrename(N1,"_prep");
 @RULES
 _xNIL <-
 	_ambig	### (1)
@@ -41,10 +41,10 @@ _xNIL <-
 # 2. INFINITIVE VERB:  "to" + ambiguous-verb  ->  verb  ("to fall")
 ###############################################
 @CHECK
-	if (!N("verb",2))
+	if (!N2.verb)
 		fail();
 @POST
-	pnrename(N(2),"_verb");
+	pnrename(N2,"_verb");
 @RULES
 _xNIL <-
 	_to	### (1)
@@ -56,10 +56,10 @@ _xNIL <-
 #    ("he saw", "she left")
 ###############################################
 @CHECK
-	if (!N("verb",2))
+	if (!N2.verb)
 		fail();
 @POST
-	pnrename(N(2),"_verb");
+	pnrename(N2,"_verb");
 @RULES
 _xNIL <-
 	_pron	### (1)
@@ -72,10 +72,10 @@ _xNIL <-
 #     "does not like", "was broken")
 ###############################################
 @CHECK
-	if (!N("verb",3))
+	if (!N3.verb)
 		fail();
 @POST
-	pnrename(N(3),"_verb");
+	pnrename(N3,"_verb");
 @RULES
 _xNIL <-
 	_aux						### (1)
@@ -90,17 +90,17 @@ _xNIL <-
 #     drove the road")
 ###############################################
 @CHECK
-	if (!N("coord",1))		# and / but / or / nor / yet  (en-coord.dict)
+	if (!N1.coord)		# and / but / or / nor / yet  (en-coord.dict)
 		fail();
-	if (!N("verb",2))
+	if (!N2.verb)
 		fail();
 	# require a clear object start (determiner/pronoun) after the verb, so that
 	# NP coordination with an adjective ("wars and long droughts") is not
 	# mistaken for a second verb.
-	if (!(IsType(N(3),"_det") || IsType(N(3),"_pron")))
+	if (!(IsType(N3,"_det") || IsType(N3,"_pron")))
 		fail();
 @POST
-	pnrename(N(2),"_verb");
+	pnrename(N2,"_verb");
 @RULES
 _xNIL <-
 	_conj	### (1) and / but / or
@@ -114,10 +114,10 @@ _xNIL <-
 #    ("quick brown ...", "light rain", "old man", "heavy books")
 ###############################################
 @CHECK
-	if (!(N("adj",1) && IsNom(N(2))))
+	if (!(N1.adj && IsNom(N2)))
 		fail();
 @POST
-	pnrename(N(1),"_adj");
+	pnrename(N1,"_adj");
 @RULES
 _xNIL <-
 	_ambig	### (1)
@@ -132,10 +132,10 @@ _xNIL <-
 #    ("brown fox" -> fox, "heavy books" -> books, "the park", "his house")
 ###############################################
 @CHECK
-	if (!(N("noun",2) && !N("adj",2)))
+	if (!(N2.noun && !N2.adj))
 		fail();
 @POST
-	pnrename(N(2),"_noun");
+	pnrename(N2,"_noun");
 @RULES
 _xNIL <-
 	_xWILD [one match=(_det _adj)]	### (1)
@@ -148,18 +148,18 @@ _xNIL <-
 #    An "-ing" word here is a participle, not a compound head, so skip it.
 ###############################################
 @CHECK
-	if (!N("noun",3))
+	if (!N3.noun)
 		fail();
-	if (strendswith(N("$text",3),"ing"))
+	if (strendswith(N3.$text,"ing"))
 		fail();
 	# if the third word is a likely verb (verb-capable and followed by an
 	# object/adjunct) it is the clause verb, not a compound head: skip.
 	# ("the dogs chased the ball", "this process repeats again")
-	if (N("verb",3) && (IsType(N(4),"_det") || IsType(N(4),"_pron")
-			|| IsType(N(4),"_adj") || IsType(N(4),"_adv")))
+	if (N3.verb && (IsType(N4,"_det") || IsType(N4,"_pron")
+			|| IsType(N4,"_adj") || IsType(N4,"_adv")))
 		fail();
 @POST
-	pnrename(N(3),"_noun");
+	pnrename(N3,"_noun");
 @RULES
 _xNIL <-
 	_det			### (1)
@@ -179,13 +179,13 @@ _xNIL <-
 #    walk home" as nouns.
 ###############################################
 @CHECK
-	if (!N("verb",3))
+	if (!N3.verb)
 		fail();
-	if (!(IsType(N(4),"_prep") || IsType(N(4),"_adv") || IsType(N(4),"_det")
-			|| IsType(N(4),"_pron") || IsType(N(4),"_adj")))
+	if (!(IsType(N4,"_prep") || IsType(N4,"_adv") || IsType(N4,"_det")
+			|| IsType(N4,"_pron") || IsType(N4,"_adj")))
 		fail();
 @POST
-	pnrename(N(3),"_verb");
+	pnrename(N3,"_verb");
 @RULES
 _xNIL <-
 	_xWILD [one match=(_noun _pron)]	### (1) subject
@@ -200,10 +200,10 @@ _xNIL <-
 #    ("the other boats", "the each side")
 ###############################################
 @CHECK
-	if (!IsNom(N(3)))
+	if (!IsNom(N3))
 		fail();
 @POST
-	pnrename(N(2),"_adj");
+	pnrename(N2,"_adj");
 @RULES
 _xNIL <-
 	_det	### (1)

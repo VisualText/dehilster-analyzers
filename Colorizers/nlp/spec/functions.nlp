@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-if (N("keyword")) {
+if (N.keyword) {
 	group(1,1,"_keyword");
-} else if (N("function")) {
+} else if (N.function) {
 	group(1,1,"_function");
 }
 

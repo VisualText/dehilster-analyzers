@@ -9,27 +9,27 @@
 @PATH _ROOT _LINE
 
 @POST
-X("con",2) = getconcept(G("langs"),N("$text",2));
-addstrval(X("con",2),"iso2",N("$text",3));
-addstrval(X("con",2),"iso3",N("$text",4));
-addstrval(X("con",2),"iso4",N("$text",5));
-L("description") = N("$text",6);
-if (strlength(L("description")) > 1)
-	addstrval(X("con",2),"description",L("description"));
+X2.con = getconcept(G.langs,N2.$text);
+addstrval(X2.con,"iso2",N3.$text);
+addstrval(X2.con,"iso3",N4.$text);
+addstrval(X2.con,"iso4",N5.$text);
+L.description = N6.$text;
+if (strlength(L.description) > 1)
+	addstrval(X2.con,"description",L.description);
 
-X("con2",2) = getconcept(G("langs"),N("$text",3));
-addstrval(X("con2",2),"iso",N("$text",2));
-addstrval(X("con2",2),"iso3",N("$text",4));
-addstrval(X("con2",2),"iso4",N("$text",5));
-if (strlength(L("description")) > 1)
-	addstrval(X("con2",2),"description",L("description"));
+X2.con2 = getconcept(G.langs,N3.$text);
+addstrval(X2.con2,"iso",N2.$text);
+addstrval(X2.con2,"iso3",N4.$text);
+addstrval(X2.con2,"iso4",N5.$text);
+if (strlength(L.description) > 1)
+	addstrval(X2.con2,"description",L.description);
 
-pnrename(N(1),"_language");
-pnrename(N(2),"_iso");
-pnrename(N(3),"_iso2");
-pnrename(N(4),"_iso3");
-pnrename(N(5),"_iso3");
-pnrename(N(6),"_description");
+pnrename(N1,"_language");
+pnrename(N2,"_iso");
+pnrename(N3,"_iso2");
+pnrename(N4,"_iso3");
+pnrename(N5,"_iso3");
+pnrename(N6,"_description");
 
 @RULES
 _xNIL <-

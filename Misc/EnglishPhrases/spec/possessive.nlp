@@ -12,10 +12,10 @@
 @NODES _ROOT
 
 @CHECK
-	if (N("$text",3) != "s" && N("$text",3) != "S")
+	if (N3.$text != "s" && N3.$text != "S")
 		fail();
 @POST
-	N("possessive",1) = 1;
+	N1.possessive = 1;
 	excise(2,3);
 @RULES
 _xNIL <-

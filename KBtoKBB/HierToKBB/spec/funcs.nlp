@@ -8,11 +8,11 @@
 
 @DECL
 
-Spaces(L("output"), L("num"), L("spaces")) {
+Spaces(L.output, L.num, L.spaces) {
     "debug.txt" << "moose\n";
-    while (L("i") < L("num")) {
-        L("output") << L("spaces");
-        L("i")++;
+    while (L.i < L.num) {
+        L.output << L.spaces;
+        L.i++;
     }
 }
 

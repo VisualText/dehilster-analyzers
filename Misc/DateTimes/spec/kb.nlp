@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-AddDate(N(1));
+AddDate(N1);
 
 @RULES
 _xNIL <-
@@ -17,7 +17,7 @@ _xNIL <-
 	@@
 
 @POST
-AddTime(N(1));
+AddTime(N1);
 
 @RULES
 _xNIL <-

@@ -8,12 +8,12 @@
 
 @DECL
 
-Spaces(L("num"), L("spaces")) {
-    while (L("i") < L("num")) {
-        L("str") = L("str") +  L("spaces");
-        L("i")++;
+Spaces(L.num, L.spaces) {
+    while (L.i < L.num) {
+        L.str = L.str +  L.spaces;
+        L.i++;
     }
-    return L("str");
+    return L.str;
 }
 
 @@DECL

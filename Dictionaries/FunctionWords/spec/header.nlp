@@ -8,12 +8,12 @@
 
 @CODE
 
-L("lang") = G("lang");
-L("iso") = findconcept(G("langs"),L("lang") );
-if(L("iso")) {
-    L("lang") = strval(L("iso"),"language");
+L.lang = G.lang;
+L.iso = findconcept(G.langs,L.lang );
+if(L.iso) {
+    L.lang = strval(L.iso,"language");
 }
 
-G("dictname") << "# " << L("lang") << " function words\n";
+G.dictname << "# " << L.lang << " function words\n";
 
 @@CODE

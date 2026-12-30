@@ -12,7 +12,7 @@
 <1,1> var("human");
 
 @POST
-S("con") = getconcept(G("people"),strtolower(phrasetext()));
+S.con = getconcept(G.people,strtolower(phrasetext()));
 single();
 
 @RULES

@@ -8,51 +8,51 @@
 
 @DECL
 
-GenderStr(L("gender")) {
-    if (L("gender") == "female")
+GenderStr(L.gender) {
+    if (L.gender == "female")
         return "f";
-    else if (L("gender") == "male")
+    else if (L.gender == "male")
         return "m";
-    return L("gender");
+    return L.gender;
 }
 
-SQLEscapeText(L("text")) {
-    L("text") = strsubst(L("text"), "'", "''"); ## escape single quotes
-    L("text") = strsubst(L("text"), "\n", "\\n"); ## escape newlines
-    return L("text");
+SQLEscapeText(L.text) {
+    L.text = strsubst(L.text, "'", "''"); ## escape single quotes
+    L.text = strsubst(L.text, "\n", "\\n"); ## escape newlines
+    return L.text;
 }
 
-SQLFindConStr(L("concept"),L("name"),L("attr"),L("append")) {
-    L("con") = findconcept(L("concept"),L("name"));
-    if (L("append")) {   
-        L("text") = ", ";
+SQLFindConStr(L.concept,L.name,L.attr,L.append) {
+    L.con = findconcept(L.concept,L.name);
+    if (L.append) {   
+        L.text = ", ";
     }
-    return L("text") + "'" + strval(L("con"),L("attr")) + "'";
+    return L.text + "'" + strval(L.con,L.attr) + "'";
 }
 
-SQLAddConName(L("concept"),L("append")) {
-    if (L("append")) {   
-        L("text") = ", ";
+SQLAddConName(L.concept,L.append) {
+    if (L.append) {   
+        L.text = ", ";
     }
-    return L("text") + "'" + conceptname(L("concept")) + "'";
+    return L.text + "'" + conceptname(L.concept) + "'";
 }
 
-SQLAddConStr(L("concept"),L("attr"),L("append")) {
-    L("str") = strval(L("concept"),L("attr"));
-    if (L("attr") == "gender") {
-        L("str") = GenderStr(L("str"));
+SQLAddConStr(L.concept,L.attr,L.append) {
+    L.str = strval(L.concept,L.attr);
+    if (L.attr == "gender") {
+        L.str = GenderStr(L.str);
     }
-    if (L("append")) {   
-        L("text") = ", ";
+    if (L.append) {   
+        L.text = ", ";
     }
-    return L("text") + "'" + L("str") + "'";
+    return L.text + "'" + L.str + "'";
 }
 
-SQLAddNum(L("num"),L("append")) {
-    if (L("append")) {   
-        L("text") = ", ";
+SQLAddNum(L.num,L.append) {
+    if (L.append) {   
+        L.text = ", ";
     }
-    return L("text") + str(L("num"));
+    return L.text + str(L.num);
 }
 
 @@DECL

@@ -12,7 +12,7 @@
 <1,1> var("pos");
 
 @POST
-G("vocab") << G("word") << " pos=" << N("pos");
+G.vocab << G.word << " pos=" << N.pos;
 
 @RULES
 _xNIL <-

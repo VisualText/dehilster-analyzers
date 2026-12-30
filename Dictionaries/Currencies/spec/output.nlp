@@ -8,16 +8,16 @@
 
 @CODE
 
-sortchilds(G("currency"));
-SaveKB("currency.kbb",G("currency"),2);
+sortchilds(G.currency);
+SaveKB("currency.kbb",G.currency,2);
 
-G("dict") = "currency.dict";
-G("dict") << "# Currency Symbols\n";
+G.dict = "currency.dict";
+G.dict << "# Currency Symbols\n";
 
-L("con") = down(G("currency"));
-while (L("con")) {
-    "currency.dict" << conceptname(L("con")) << " currency=" << strval(L("con"),"name") << "\n";
-    L("con") = next(L("con"));
+L.con = down(G.currency);
+while (L.con) {
+    "currency.dict" << conceptname(L.con) << " currency=" << strval(L.con,"name") << "\n";
+    L.con = next(L.con);
 }
 
 @@CODE

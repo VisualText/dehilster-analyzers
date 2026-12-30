@@ -9,13 +9,13 @@
 @NODES _LINE
 
 @POST
-L("abbrev") = strtolower(N("$text",2));
-L("con") = findconcept(G("timezones"),L("abbrev"));
-if (L("con")) {
-	X("con",2) = MakeCountCon(L("con"),L("abbrev"));
-	IncrementCount(L("con"),"ambig");
+L.abbrev = strtolower(N2.$text);
+L.con = findconcept(G.timezones,L.abbrev);
+if (L.con) {
+	X2.con = MakeCountCon(L.con,L.abbrev);
+	IncrementCount(L.con,"ambig");
 } else {
-	X("con",2) = getconcept(G("timezones"),strtolower(L("abbrev")));
+	X2.con = getconcept(G.timezones,strtolower(L.abbrev));
 }
 
 @RULES

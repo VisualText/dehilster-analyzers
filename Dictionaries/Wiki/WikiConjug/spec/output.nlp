@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("words"),2);
+DisplayKB(G.words,2);
 
 @@CODE

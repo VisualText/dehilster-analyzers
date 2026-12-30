@@ -13,13 +13,13 @@
 <3,3> var("concept");
 
 @POST
-G("output") << N("concept",1) << " s=number " << N("concept",3) << "=";
-if (strcontains(" ",N("concept",5))) {
-	G("output") << "\"" << N("$text",5) << "\"";
+G.output << N1.concept << " s=number " << N3.concept << "=";
+if (strcontains(" ",N5.concept)) {
+	G.output << "\"" << N5.$text << "\"";
 } else {
-	G("output") << N("$text",5);
+	G.output << N5.$text;
 }
-G("output") << "\n";
+G.output << "\n";
 
 @RULES
 _xNIL <-

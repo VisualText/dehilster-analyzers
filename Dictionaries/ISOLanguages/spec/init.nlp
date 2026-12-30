@@ -8,7 +8,7 @@
 
 @CODE
 
-G("langs") = getconcept(findroot(),"langs");
-G("languages") = getconcept(findroot(),"languages");
+G.langs = getconcept(findroot(),"langs");
+G.languages = getconcept(findroot(),"languages");
 
 @@CODE

@@ -9,7 +9,7 @@
 @PATH _ROOT _detailZone
 
 @POST
-X("detail",2) = N("$text",2);
+X2.detail = N2.$text;
 
 @RULES
 _xNIL <-
@@ -18,7 +18,7 @@ _xNIL <-
 	@@
 
 @POST
-X("value",2) = N("$text",2);
+X2.value = N2.$text;
 
 @RULES
 _xNIL <-

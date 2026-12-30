@@ -8,38 +8,38 @@
 
 @CODE
 
-L("line") = pndown(pnroot());
-while (L("line")) {
-    L("node") = pndown(L("line"));
-    while (L("node")) {
-        L("name") = pnname(L("node"));
-        if (L("name") == "_indent") {
-            L("num") = pnvar(L("node"),"indent");
-            L("i") = 0;
-            while (L("i") < L("num")) {
-                G("out") << "&nbsp;";
-                L("i")++;
+L.line = pndown(pnroot());
+while (L.line) {
+    L.node = pndown(L.line);
+    while (L.node) {
+        L.name = pnname(L.node);
+        if (L.name == "_indent") {
+            L.num = pnvar(L.node,"indent");
+            L.i = 0;
+            while (L.i < L.num) {
+                G.out << "&nbsp;";
+                L.i++;
             }
-        } else if (L("name") == "_concept") {
-            G("out") << AddTag(L("node"),"function");
-        } else if (L("name") == "_token") {
-            G("out") << AddTag(L("node"),"word");
-        } else if (L("name") == "_num") {
-            G("out") << AddTag(L("node"),"number");
-        } else if (L("name") == "_string") {
-            G("out") << AddTag(L("node"),"string");
-        } else if (L("name") == "_type") {
-            G("out") << AddTag(L("node"),"type");
-        } else if (L("name") == "_fired") {
-            G("out") << AddTag(L("node"),"fired");
+        } else if (L.name == "_concept") {
+            G.out << AddTag(L.node,"function");
+        } else if (L.name == "_token") {
+            G.out << AddTag(L.node,"word");
+        } else if (L.name == "_num") {
+            G.out << AddTag(L.node,"number");
+        } else if (L.name == "_string") {
+            G.out << AddTag(L.node,"string");
+        } else if (L.name == "_type") {
+            G.out << AddTag(L.node,"type");
+        } else if (L.name == "_fired") {
+            G.out << AddTag(L.node,"fired");
         } else {
-            G("out") << pnvar(L("node"),"$text");
+            G.out << pnvar(L.node,"$text");
         }
-        L("node") = pnnext(L("node"));
+        L.node = pnnext(L.node);
     }
-    G("out") << "\n";
+    G.out << "\n";
 
-    L("line") = pnnext(L("line"));
+    L.line = pnnext(L.line);
 }
 
 @@CODE

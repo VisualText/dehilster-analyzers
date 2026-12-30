@@ -9,9 +9,9 @@
 @PATH _ROOT _headerGroup _LINE
 
 @POST
-if (X("text",2) == "Discharge Medications") {
-	pnrename(X(3),"_med");
-	X("med",3) = N("$text",2);
+if (X2.text == "Discharge Medications") {
+	pnrename(X3,"_med");
+	X3.med = N2.$text;
 }
 
 @RULES

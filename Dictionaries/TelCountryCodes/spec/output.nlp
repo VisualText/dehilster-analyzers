@@ -8,28 +8,28 @@
 
 @CODE
 
-sortchilds(G("codes"));
-SaveKB("tel-country-codes.kbb",G("codes"),2);
+sortchilds(G.codes);
+SaveKB("tel-country-codes.kbb",G.codes,2);
 
-L("dict") = "tel-country-codes.dict"
-L("dict") << "# Telephone country codes\n";
-L("con") = down(G("codes"));
+L.dict = "tel-country-codes.dict"
+L.dict << "# Telephone country codes\n";
+L.con = down(G.codes);
 
-while (L("con")) {
-    L("dict") << conceptname(L("con")) << " ccode=1 country=";
-    L("attr") = findattr(L("con"),"country");
-    L("attrs") = attrvals(L("attr"));
-    L("countries") = 0;
-    while (L("attrs")) {
-        L("countries") = L("countries") + getstrval(L("attrs"));
-        if (nextval(L("attrs"))) {
-            L("countries") = L("countries") + ",";
+while (L.con) {
+    L.dict << conceptname(L.con) << " ccode=1 country=";
+    L.attr = findattr(L.con,"country");
+    L.attrs = attrvals(L.attr);
+    L.countries = 0;
+    while (L.attrs) {
+        L.countries = L.countries + getstrval(L.attrs);
+        if (nextval(L.attrs)) {
+            L.countries = L.countries + ",";
         }
-        L("attrs") = nextval(L("attrs"));
+        L.attrs = nextval(L.attrs);
     }
-    L("dict") << QuoteIfNeeded(L("countries"));
-    L("dict") <<"\n";
-    L("con") = next(L("con"));
+    L.dict << QuoteIfNeeded(L.countries);
+    L.dict <<"\n";
+    L.con = next(L.con);
 }
 
 @@CODE

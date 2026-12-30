@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-S("text") = N("$text",4);
-X("header") = N("$text",4);
+S.text = N4.$text;
+X.header = N4.$text;
 single();
 
 @RULES
@@ -25,7 +25,7 @@ _bold <-
 	@@
 
 @POST
-pnrename(X(2),"_separator");
+pnrename(X2,"_separator");
 
 @RULES
 _xNIL <-

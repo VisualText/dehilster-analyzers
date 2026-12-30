@@ -9,8 +9,8 @@
 @PATH _ROOT _paragraph _sentence _titleCaps
 
 @POST
-if (N("name") == "first" || N("name") == "surname")
-	X("human")++;
+if (N.name == "first" || N.name == "surname")
+	X.human++;
 
 @RULES
 _xNIL <-

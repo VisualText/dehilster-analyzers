@@ -8,8 +8,8 @@
 
 @CODE
 
-if (G("$islastfile")) {
-	SaveKB("mykb.kbb",G("kb"),2);
+if (G.$islastfile) {
+	SaveKB("mykb.kbb",G.kb,2);
 }
 
 @@CODE

@@ -15,8 +15,8 @@
 <3,3> var("age");
 
 @POST
-S("con") = AddPerson(N(1),0);
-addnumval(S("con"),"age",num(N("$text",3)));
+S.con = AddPerson(N1,0);
+addnumval(S.con,"age",num(N3.$text));
 single();
 
 @RULES

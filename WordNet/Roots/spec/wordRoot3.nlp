@@ -9,9 +9,9 @@
 @NODES _LINE
 
 @POST
-X("processed") = 1;
-AddWordRoot(N("$text",2),N("$text",4));
-AddWordRoot(N("$text",2),N("$text",6));
+X.processed = 1;
+AddWordRoot(N2.$text,N4.$text);
+AddWordRoot(N2.$text,N6.$text);
 "three.txt" << phrasetext() << "\n";
 
 @RULES

@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_classCL");
+pnrename(X2,"_classCL");
 
 @RULES
 _xNIL <-
@@ -21,7 +21,7 @@ _xNIL <-
 	@@
 
 @POST
-pnrename(X(2),"_flexão");
+pnrename(X2,"_flexão");
 
 @RULES
 _xNIL <-

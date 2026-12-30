@@ -8,6 +8,6 @@
 
 @CODE
 
-G("emojis") = getconcept(findroot(),"emojis");
+G.emojis = getconcept(findroot(),"emojis");
 
 @@CODE

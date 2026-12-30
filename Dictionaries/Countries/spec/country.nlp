@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-"country.dict" << strtolower(N("$text",4)) << " country=1\n";
+"country.dict" << strtolower(N4.$text) << " country=1\n";
 
 @RULES
 _xNIL <-

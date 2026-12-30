@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-S("con") = N("$text",2);
-X("con") = N("$text",2);
+S.con = N2.$text;
+X.con = N2.$text;
 single();
 
 @RULES

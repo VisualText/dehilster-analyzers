@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-L("num") = num(N("$text",1));
-NumberType(N(1),L("num"));
+L.num = num(N1.$text);
+NumberType(N1,L.num);
 
 @RULES
 _xNIL <-

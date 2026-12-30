@@ -9,11 +9,11 @@
 @NODES _ROOT
 
 @POST
-L("text") = N("$text",1);
+L.text = N1.$text;
 
-L("con") = getconcept(G("text"),"text");
-L("text con") = MakeCountCon(L("con"),"text");
-addstrval(L("text con"),"text",N("$text",1));
+L.con = getconcept(G.text,"text");
+L."text con" = MakeCountCon(L.con,"text");
+addstrval(L."text con","text",N1.$text);
 
 @RULES
 _xNIL <-

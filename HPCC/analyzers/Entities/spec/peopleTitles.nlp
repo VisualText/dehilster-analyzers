@@ -13,8 +13,8 @@
 ###############################################
 
 @POST
-S("con") = AddPerson(N(1),0);
-AddUniqueStr(S("con"),"title",N("title",2));
+S.con = AddPerson(N1,0);
+AddUniqueStr(S.con,"title",N2.title);
 single();
 
 @RULES
@@ -31,7 +31,7 @@ _person <-
 <1,1> var("plural");
 
 @POST
-AddPeople(N(2),"title",N("$text",1));
+AddPeople(N2,"title",N1.$text);
 single();
 
 @RULES
@@ -45,17 +45,17 @@ _titleConj <-
 ###############################################
 
 @POST
-if (N(3)) {
-	S("con") = AddPerson(N(2),N(3));
+if (N3) {
+	S.con = AddPerson(N2,N3);
 } else {
-	S("con") = AddPerson(N(2),0);
+	S.con = AddPerson(N2,0);
 }
-if (N("title",1))
-	AddUniqueStr(S("con"),"title",N("title",1));
+if (N1.title)
+	AddUniqueStr(S.con,"title",N1.title);
 else
-	AddUniqueStr(S("con"),"title",N("$text",1));
-if (N("agency",1))
-	AddUniqueStr(S("con"),"agency",N("agency",1));
+	AddUniqueStr(S.con,"title",N1.$text);
+if (N1.agency)
+	AddUniqueStr(S.con,"agency",N1.agency);
 single();
 
 @RULES

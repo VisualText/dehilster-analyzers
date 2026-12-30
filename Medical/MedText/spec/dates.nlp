@@ -10,16 +10,16 @@
 
 @POST
 
-if (X("type",2) == "birthdate") {
-	L("patient") = getconcept(G("text"),"patient");
-	L("con") = getconcept(L("patient"),"birthdate");
+if (X2.type == "birthdate") {
+	L.patient = getconcept(G.text,"patient");
+	L.con = getconcept(L.patient,"birthdate");
 } else {
-	L("con") = makeconcept(G("text"),X("type",2));
+	L.con = makeconcept(G.text,X2.type);
 }
-addstrval(L("con"),"date",phrasetext());
-addnumval(L("con"),"month",num(N("$text",2)));
-addnumval(L("con"),"day",num(N("$text",4)));
-addnumval(L("con"),"year",num(N("$text",6)));
+addstrval(L.con,"date",phrasetext());
+addnumval(L.con,"month",num(N2.$text));
+addnumval(L.con,"day",num(N4.$text));
+addnumval(L.con,"year",num(N6.$text));
 
 @RULES
 _xNIL <-

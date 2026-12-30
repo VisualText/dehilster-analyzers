@@ -9,7 +9,7 @@
 @PATH _ROOT _row _column
 
 @POST
-G("file") << strtolower(N("$text",2)) << " name=surname\n";
+G.file << strtolower(N2.$text) << " name=surname\n";
 
 @RULES
 _xNIL <-

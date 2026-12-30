@@ -8,7 +8,7 @@
 
 @CODE
 
-G("filename") = "en-postal-secondary-designators";
-G("designators") = getconcept(findroot(),"designators");
+G.filename = "en-postal-secondary-designators";
+G.designators = getconcept(findroot(),"designators");
 
 @@CODE

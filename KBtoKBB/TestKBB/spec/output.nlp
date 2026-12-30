@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("parse"),2);
+DisplayKB(G.parse,2);
 
 @@CODE

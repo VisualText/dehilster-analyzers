@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("title") = N("title",1);
+S.title = N1.title;
 single();
 
 @RULES

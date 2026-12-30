@@ -9,7 +9,7 @@
 @PATH _ROOT _rule _suggested
 
 @POST
-pnrename(N(2),"_suggest");
+pnrename(N2,"_suggest");
 
 @RULES
 _xNIL <-

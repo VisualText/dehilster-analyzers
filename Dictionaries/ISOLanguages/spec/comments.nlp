@@ -8,7 +8,7 @@
 
 @CODE
 
-G("file2") << "# 2 letter ISO language codes\n";
-G("file3") << "# 3 letter ISO language codes\n";
+G.file2 << "# 2 letter ISO language codes\n";
+G.file3 << "# 3 letter ISO language codes\n";
 
 @@CODE

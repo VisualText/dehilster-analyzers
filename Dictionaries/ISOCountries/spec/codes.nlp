@@ -9,20 +9,20 @@
 @NODES _LINE
 
 @POST
-"iso-countries.dict" << N("two") << " iso=2 three=" << N("three") << " name=\"" << X("country",2) << "\"\n";
-"iso-countries.dict" << N("three") << " iso=3 two=" << N("two") << " name=\"" << X("country",2) << "\"\n";
-addstrval(X("con",2),"iso2",N("two"));
-addstrval(X("con",2),"iso3",N("three"));
+"iso-countries.dict" << N.two << " iso=2 three=" << N.three << " name=\"" << X2.country << "\"\n";
+"iso-countries.dict" << N.three << " iso=3 two=" << N.two << " name=\"" << X2.country << "\"\n";
+addstrval(X2.con,"iso2",N.two);
+addstrval(X2.con,"iso3",N.three);
 
-L("iso") = getconcept(G("iso"),N("two"));
-addstrval(L("iso"),"iso3",N("three"));
-addstrval(L("iso"),"num",N("num"));
-addstrval(L("iso"),"country",X("country",2));
+L.iso = getconcept(G.iso,N.two);
+addstrval(L.iso,"iso3",N.three);
+addstrval(L.iso,"num",N.num);
+addstrval(L.iso,"country",X2.country);
 
-L("iso") = getconcept(G("iso"),N("three"));
-addstrval(L("iso"),"iso2",N("two"));
-addstrval(L("iso"),"num",N("num"));
-addstrval(L("iso"),"country",X("country",2));
+L.iso = getconcept(G.iso,N.three);
+addstrval(L.iso,"iso2",N.two);
+addstrval(L.iso,"num",N.num);
+addstrval(L.iso,"country",X2.country);
 
 @RULES
 _xNIL <-

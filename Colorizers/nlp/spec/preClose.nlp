@@ -8,8 +8,8 @@
 
 @CODE
 
-G("out") << "</pre>\n";
+G.out << "</pre>\n";
 
-closefile(G("out"));
+closefile(G.out);
 
 @@CODE

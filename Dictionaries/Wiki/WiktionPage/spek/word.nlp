@@ -12,8 +12,8 @@
 <1,1> vareq("num",0);
 
 @POST
-G("word") = N("$text",1);
-"word.txt" << N("$text",1) << "\n";
+G.word = N1.$text;
+"word.txt" << N1.$text << "\n";
 
 @RULES
 _xNIL <-

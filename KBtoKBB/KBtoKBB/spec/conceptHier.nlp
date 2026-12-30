@@ -9,16 +9,16 @@
 @NODES _LINE
 
 @POST
-G("i") = 0;
-"cons.txt" << "\n" << X("text") << "\n";
-"cons.txt" << "Array: " << G("cons") << "\n";
-"cons.txt" << "Start: " << N("con",4) << " == " << G("cons")[G("i")] << "\n";
-if (N("con",4) == G("cons")[G("i")]) {
-	G("output") << "  ";
+G.i = 0;
+"cons.txt" << "\n" << X.text << "\n";
+"cons.txt" << "Array: " << G.cons << "\n";
+"cons.txt" << "Start: " << N4.con << " == " << G.cons[G.i] << "\n";
+if (N4.con == G.cons[G.i]) {
+	G.output << "  ";
 } else {
-	G("output") << N("con",4);
+	G.output << N4.con;
 }
-G("cons")[G("i")] = N("con",4);
+G.cons[G.i] = N4.con;
 
 @RULES
 _xNIL <-
@@ -29,16 +29,16 @@ _xNIL <-
 	@@
 
 @POST
-G("i")++;
-"cons.txt" << "End: " << N("con",1) << " == " << G("cons")[G("i")] << "\n";
-if (N("con",1) == G("cons")[G("i")]) {
-	G("output") << "  ";
-} else if (X("num",1) == 0) {
-	G("output") << "\n" << Spaces(G("output"),G("i"),"  ") << N("con",1);
+G.i++;
+"cons.txt" << "End: " << N1.con << " == " << G.cons[G.i] << "\n";
+if (N1.con == G.cons[G.i]) {
+	G.output << "  ";
+} else if (X1.num == 0) {
+	G.output << "\n" << Spaces(G.output,G.i,"  ") << N1.con;
 } else  {
-	G("output") << " " << N("con",1) << "\n";	
+	G.output << " " << N1.con << "\n";	
 }
-G("cons")[G("i")] = N("con",1);
+G.cons[G.i] = N1.con;
 
 @RULES
 _xNIL <-
@@ -47,16 +47,16 @@ _xNIL <-
 	@@
 
 @POST
-G("i")++;
-"cons.txt" << "Mid: " << N("con",1) << " == " << G("cons")[G("i")] << "\n";
-if (N("con",1) == G("cons")[G("i")]) {
-	G("output") << "  ";
-} else if (X("num",1) == 0) {
-	G("output") << "\n" << Spaces(G("output"),G("i"),"  ") << N("con",1);
+G.i++;
+"cons.txt" << "Mid: " << N1.con << " == " << G.cons[G.i] << "\n";
+if (N1.con == G.cons[G.i]) {
+	G.output << "  ";
+} else if (X1.num == 0) {
+	G.output << "\n" << Spaces(G.output,G.i,"  ") << N1.con;
 } else {
-	G("output") << " " << N("con",1);
+	G.output << " " << N1.con;
 }
-G("cons")[G("i")] = N("con",1);
+G.cons[G.i] = N1.con;
 
 @RULES
 _xNIL <-

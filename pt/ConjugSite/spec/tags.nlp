@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_strong");
+pnrename(X2,"_strong");
 
 @RULES
 _xNIL <-
@@ -19,7 +19,7 @@ _xNIL <-
 	@@
 		
 @POST
-pnrename(X(2),"_detail");
+pnrename(X2,"_detail");
 
 @RULES
 _xNIL <-
@@ -32,7 +32,7 @@ _xNIL <-
 	@@
 		
 @POST
-pnrename(X(2),"_classF");
+pnrename(X2,"_classF");
 
 @RULES
 _xNIL <-
@@ -44,7 +44,7 @@ _xNIL <-
 	@@
 
 @POST
-pnrename(X(2),"_verbTenseSubtitle");
+pnrename(X2,"_verbTenseSubtitle");
 
 @RULES
 _xNIL <-
@@ -57,7 +57,7 @@ _xNIL <-
 	@@
 
 @POST
-pnrename(X(2),"_verbTenseTitle");
+pnrename(X2,"_verbTenseTitle");
 
 @RULES
 _xNIL <-
@@ -70,7 +70,7 @@ _xNIL <-
 	@@
 
 @POST
-pnrename(X(2),"_pronome");
+pnrename(X2,"_pronome");
 
 @RULES
 _pronome <-

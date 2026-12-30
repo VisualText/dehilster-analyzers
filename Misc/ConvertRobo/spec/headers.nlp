@@ -9,7 +9,7 @@
 @NODES _body
 
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single();
 
 @RULES
@@ -20,9 +20,9 @@ _headerOne <-
 	@@
 
 @POST
-S("text") = N("$text",2);
-if (S("text") == "See Also") {
-	S("see also") = 1;
+S.text = N2.$text;
+if (S.text == "See Also") {
+	S."see also" = 1;
 }
 single();
 

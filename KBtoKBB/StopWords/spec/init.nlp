@@ -8,6 +8,6 @@
 
 @CODE
 
-G("file") = G("$inputhead") + ".dict";
+G.file = G.$inputhead + ".dict";
 
 @@CODE

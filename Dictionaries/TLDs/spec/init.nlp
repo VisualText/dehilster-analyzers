@@ -8,6 +8,6 @@
 
 @CODE
 
-G("tld") = getconcept(findroot(),"tld");
+G.tld = getconcept(findroot(),"tld");
 
 @@CODE

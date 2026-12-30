@@ -9,7 +9,7 @@
 @PATH _ROOT _body _table _tr
 
 @POST
-X("columns",4)++;
+X4.columns++;
 single();
 
 @RULES

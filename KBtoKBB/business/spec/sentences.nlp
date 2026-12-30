@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-    S("sent") = MakeCountCon(G("parse"),"sentence");
-    addstrval(S("sent"),"text",N("$text",1));
-    "sents.txt" << "'" << N("$text",1) << "'\n";
+    S.sent = MakeCountCon(G.parse,"sentence");
+    addstrval(S.sent,"text",N1.$text);
+    "sents.txt" << "'" << N1.$text << "'\n";
     single();
 
 @RULES

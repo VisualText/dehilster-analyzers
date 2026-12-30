@@ -8,16 +8,16 @@
 
 @CODE
 
-L("suffix") = down(G("suffix"));
-while (L("suffix")) {
-    L("suf") = down(L("suffix"));
-    while (L("suf")) {
-        "street-suffix.dict" << conceptname(L("suf")) << " usps=" << strval(L("suffix"),"standard") << "\n";
-        L("suf") = next(L("suf"));
+L.suffix = down(G.suffix);
+while (L.suffix) {
+    L.suf = down(L.suffix);
+    while (L.suf) {
+        "street-suffix.dict" << conceptname(L.suf) << " usps=" << strval(L.suffix,"standard") << "\n";
+        L.suf = next(L.suf);
     }
-    L("suffix") = next(L("suffix"));
+    L.suffix = next(L.suffix);
 }
 
-SaveKB("street-suffix.kbb",G("suffix"),2);
+SaveKB("street-suffix.kbb",G.suffix,2);
 
 @@CODE

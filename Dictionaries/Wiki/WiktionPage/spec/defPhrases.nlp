@@ -9,7 +9,7 @@
 @PATH _ROOT _headerZone _headerZone _list
 
 @POST
-X("is",4) = N("$text",3);
+X4.is = N3.$text;
 
 @RULES
 _xNIL <-
@@ -19,7 +19,7 @@ _xNIL <-
 	@@
 
 @POST
-X("isa",4) = N("$text",2);
+X4.isa = N2.$text;
 
 @RULES
 _xNIL <-

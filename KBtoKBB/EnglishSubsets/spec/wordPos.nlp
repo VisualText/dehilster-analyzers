@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-	X("word") = N("$text",2);
+	X.word = N2.$text;
 	single();
 @RULES
 _word <-
@@ -19,7 +19,7 @@ _word <-
 
 
 @POST
-	X("pos") = N("$text",3);
+	X.pos = N3.$text;
 	single();
 @RULES
 _pos <-

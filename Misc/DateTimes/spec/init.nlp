@@ -8,6 +8,6 @@
 
 @CODE
 
-G("datetimes") = getconcept(findroot(),"datetimes");
+G.datetimes = getconcept(findroot(),"datetimes");
 
 @@CODE

@@ -9,15 +9,15 @@
 @NODES _ROOT
 
 @CHECK
-if (N("level",1) == G("max header"))
+if (N1.level == G."max header")
 	succeed();
 fail();
 
 @POST
-"nesting.txt" << "header: " << N("level",1) << " " << N("header",1) << "\n";
-S("level") = N("level",1);
-S("header") = N("header",1);
-S("pos") = N("pos",1);
+"nesting.txt" << "header: " << N1.level << " " << N1.header << "\n";
+S.level = N1.level;
+S.header = N1.header;
+S.pos = N1.pos;
 single();
 
 @RULES
@@ -27,10 +27,10 @@ _headerZone <-
 	@@
 
 @POST
-G("max header")--;
-if (G("max header") < 1)
+G."max header"--;
+if (G."max header" < 1)
 	exitpass();
-"nesting.txt" << "max: " << G("max header") << "\n";
+"nesting.txt" << "max: " << G."max header" << "\n";
 @RULES
 _xNIL <-
 	_xWILD [match=(_LINE _headerZone)]

@@ -13,7 +13,7 @@
 ###############################################
 
 @POST
-AddAffiliation(N(1));
+AddAffiliation(N1);
 single();
 
 @RULES

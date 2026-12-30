@@ -9,7 +9,7 @@
 @PATH _ROOT _detailZone _LINE _value
 
 @POST
-if (X("detail",2) == "Transitividade") {
+if (X2.detail == "Transitividade") {
 	single();
 }
 

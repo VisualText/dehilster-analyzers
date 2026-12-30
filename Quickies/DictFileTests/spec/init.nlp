@@ -8,7 +8,7 @@
 
 @CODE
 
-G("kb") = getconcept(findroot(),"kb");
-rmchildren(G("kb"));
+G.kb = getconcept(findroot(),"kb");
+rmchildren(G.kb);
 
 @@CODE

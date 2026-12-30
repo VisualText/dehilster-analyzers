@@ -14,10 +14,10 @@
 # "before he left" / "after the rain stopped" -> subordinator; "before the walk"
 # (no verb) is left as a preposition for the PP pass.
 @CHECK
-	if (!N("subordprep",1))
+	if (!N1.subordprep)
 		fail();
 @POST
-	pnrename(N(1),"_sub");
+	pnrename(N1,"_sub");
 @RULES
 _xNIL <-
 	_xWILD [one match=(_prep _conj _adv)]			### (1) the candidate word
@@ -28,10 +28,10 @@ _xNIL <-
 
 # Reliable subordinators: tag wherever they appear.
 @CHECK
-	if (!N("subord",1))
+	if (!N1.subord)
 		fail();
 @POST
-	pnrename(N(1),"_sub");
+	pnrename(N1,"_sub");
 @RULES
 _xNIL <-
 	_xANY	### (1)

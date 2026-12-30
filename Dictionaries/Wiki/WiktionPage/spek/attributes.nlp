@@ -8,32 +8,32 @@
 
 @PATH _ROOT _textZone _headerZone _LINE
 
-@POST X("lang") = N("lang");
+@POST X.lang = N.lang;
 @RULES _xNIL <- _langauge @@
 
 @POST
-if (X("pessoa",3)) {
-    X("pessoa2",3) = N("$text",1);
+if (X3.pessoa) {
+    X3.pessoa2 = N1.$text;
 } else {
-    X("pessoa",3) = N("$text",1);
+    X3.pessoa = N1.$text;
 }
-X("meaning",3) = 1;
+X3.meaning = 1;
 @RULES _xNIL <- _pessoa	@@
 
-@POST X("numero",3) = X("numero",4); X("meaning",3) = 1;
+@POST X3.numero = X4.numero; X3.meaning = 1;
 @RULES _xNIL <- _numero	@@
 
-@POST X("tempo",3) = X("tempo",4); X("meaning",3) = 1;
+@POST X3.tempo = X4.tempo; X3.meaning = 1;
 @RULES _xNIL <- _tempo	@@
 
-@POST X("root",3) = X("root",4); X("meaning",3) = 1;
+@POST X3.root = X4.root; X3.meaning = 1;
 @RULES _xNIL <- _root	@@
 
 @POST
-X("stem",3) = N("$text",6);
-X("verb",3) = N("$text",8);
-IncrementCount(G("conjugations"),"count");
-AddUniqueCon(G("conjugations"),N("$text",8));
+X3.stem = N6.$text;
+X3.verb = N8.$text;
+IncrementCount(G.conjugations,"count");
+AddUniqueCon(G.conjugations,N8.$text);
 single();
 
 @RULES

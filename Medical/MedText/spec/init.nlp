@@ -8,7 +8,7 @@
 
 @CODE
 
-G("texts") = getconcept(findroot(),"texts");
-G("text") = MakeCountCon(G("texts"),"text");
+G.texts = getconcept(findroot(),"texts");
+G.text = MakeCountCon(G.texts,"text");
 
 @@CODE

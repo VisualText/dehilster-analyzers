@@ -9,7 +9,7 @@
 @PATH _ROOT _detailZone _LINE
 
 @POST
-X("value",2) = N("$text",2);
+X2.value = N2.$text;
 group(2,2,"_value");
 
 @RULES

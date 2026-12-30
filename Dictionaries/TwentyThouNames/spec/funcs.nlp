@@ -8,13 +8,13 @@
 
 @DECL
 
-SaveName(L("name")) {
-	L("word") = strtolower(L("name"));
-	L("gender") = "male";
-	if (strcontains("female",strtolower(G("$inputhead")))) {
-		L("gender") = "female";
+SaveName(L.name) {
+	L.word = strtolower(L.name);
+	L.gender = "male";
+	if (strcontains("female",strtolower(G.$inputhead))) {
+		L.gender = "female";
 	}
-	G("file") << L("word") << " name=first gender=" << L("gender") << "\n";
+	G.file << L.word << " name=first gender=" << L.gender << "\n";
 }
 
 @@DECL

@@ -10,11 +10,11 @@
 
 @POST
 single();
-L("sugg") = pnup(N(2));
-L("node") = pndown(L("sugg"));
-while (L("node")) {
-	S("indent")++;
-	L("node") = pnnext(L("node"));
+L.sugg = pnup(N2);
+L.node = pndown(L.sugg);
+while (L.node) {
+	S.indent++;
+	L.node = pnnext(L.node);
 }
 
 @RULES

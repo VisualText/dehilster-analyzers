@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-"lograouro.dict" << N("abrev") << " completo=\"" << N("completo") << "\" lograouro=1\n";
+"lograouro.dict" << N.abrev << " completo=\"" << N.completo << "\" lograouro=1\n";
 single();
 
 @RULES

@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("title") = N("$text",2);
-"debug.txt" << "Tense Group: " << S("title") << " ===========\n";
+S.title = N2.$text;
+"debug.txt" << "Tense Group: " << S.title << " ===========\n";
 single();
 
 @RULES
@@ -20,8 +20,8 @@ _title <-
 	@@
 
 @POST
-S("tense") = N("$text",2);
-"debug.txt" << "Tense: " << S("tense") << "\n";
+S.tense = N2.$text;
+"debug.txt" << "Tense: " << S.tense << "\n";
 single();
 
 @RULES

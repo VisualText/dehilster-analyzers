@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-"funcwords.dict" << N("word") << " pos=" << N("pos") << "\n";
+"funcwords.dict" << N.word << " pos=" << N.pos << "\n";
 @RULES
 _xNIL <-
 	_LINE

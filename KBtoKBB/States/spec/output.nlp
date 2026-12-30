@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-if (N("type")) {
-	G("dict") << " " << N("type") << "=" << QuoteIfNeeded(strtolower(N("text")));
+if (N.type) {
+	G.dict << " " << N.type << "=" << QuoteIfNeeded(strtolower(N.text));
 }
 
 @RULES

@@ -8,6 +8,6 @@
 
 @CODE
 
-G("currency") = getconcept(findroot(),"currency");
+G.currency = getconcept(findroot(),"currency");
 
 @@CODE

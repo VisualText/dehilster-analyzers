@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("kb"),0);
+DisplayKB(G.kb,0);
 
 @@CODE

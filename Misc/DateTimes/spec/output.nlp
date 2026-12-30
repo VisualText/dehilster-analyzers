@@ -8,6 +8,6 @@
 
 @CODE
 
-SaveKB("datetimes.kbb",G("datetimes"),2);
+SaveKB("datetimes.kbb",G.datetimes,2);
 
 @@CODE

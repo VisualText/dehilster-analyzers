@@ -9,8 +9,8 @@
 @PATH _ROOT _group _subgroup _LINE
 
 @POST
-S("emoji") = N("$text",2);
-S("description") = N("$text",3);
+S.emoji = N2.$text;
+S.description = N3.$text;
 single();
 
 @RULES

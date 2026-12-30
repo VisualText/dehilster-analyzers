@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-SaveName(N("$text",5));
+SaveName(N5.$text);
 single();
 
 @RULES
@@ -23,7 +23,7 @@ _word <-
 	@@
 
 @POST
-SaveName(N("$text",5));
+SaveName(N5.$text);
 single();
 
 @RULES

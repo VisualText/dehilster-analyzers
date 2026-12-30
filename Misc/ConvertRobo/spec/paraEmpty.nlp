@@ -9,17 +9,17 @@
 @NODES _body
 
 @POST
-L("node") = pndown(N(1));
-L("has text") = 0;
-while (L("node") && !L("has text")) {
-	L("name") = pnname(L("node"));
-	if (strpiece(L("name"),0,0) != "_" || pnvar(L("node"),"text")) {
-		L("has text") = 1;
+L.node = pndown(N1);
+L."has text" = 0;
+while (L.node && !L."has text") {
+	L.name = pnname(L.node);
+	if (strpiece(L.name,0,0) != "_" || pnvar(L.node,"text")) {
+		L."has text" = 1;
 	}
-	L("node") = pnnext(L("node"));
+	L.node = pnnext(L.node);
 }
-if (!L("has text")) {
-	N("empty",1) = 1;
+if (!L."has text") {
+	N1.empty = 1;
 }
 
 @RULES

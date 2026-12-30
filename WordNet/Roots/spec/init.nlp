@@ -8,6 +8,6 @@
 
 @CODE
 
-G("out") = "roots-en.dict";
+G.out = "roots-en.dict";
 
 @@CODE

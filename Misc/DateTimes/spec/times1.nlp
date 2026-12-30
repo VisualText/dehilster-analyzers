@@ -13,7 +13,7 @@
 ###############################################
 
 @POST
-N("zulu",1) = N("zulu",3);
+N1.zulu = N3.zulu;
 listadd(1,3);
 
 @RULES
@@ -31,9 +31,9 @@ _xNIL <-
 <2,2> var("timezone");
 
 @POST
-N("tzsign",1) = N("sign",2);
-N("tzhour",1) = N("hour",2);
-if (N("min",2)) N("tzmin",1) = N("min",2);
+N1.tzsign = N2.sign;
+N1.tzhour = N2.hour;
+if (N2.min) N1.tzmin = N2.min;
 listadd(1,2);
 
 @RULES

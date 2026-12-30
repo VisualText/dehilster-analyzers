@@ -9,7 +9,7 @@
 @PATH _ROOT _textZone _languageZone
 
 @POST
-AddWord(X("word",1),X("language",3),N(1));
+AddWord(X1.word,X3.language,N1);
 
 @RULES
 _xNIL <-

@@ -9,9 +9,9 @@
 @NODES _LINE
 
 @POST
-S("sign") = N("$text",2);
-S("hour") = num(N("$text",3));
-S("min") = num(N("$text",5));
+S.sign = N2.$text;
+S.hour = num(N3.$text);
+S.min = num(N5.$text);
 single();
 
 @RULES
@@ -24,8 +24,8 @@ _utc <-
 	@@
 
 @POST
-S("sign") = N("$text",2);
-S("hour") = num(N("$text",3));
+S.sign = N2.$text;
+S.hour = num(N3.$text);
 single();
 
 @RULES

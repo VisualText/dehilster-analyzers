@@ -9,7 +9,7 @@
 @PATH _ROOT _paragraph _sentence
 
 @POST
-N("possessive",1) = 1;
+N1.possessive = 1;
 excise(2,3);
 
 @RULES

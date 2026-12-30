@@ -9,7 +9,7 @@
 @PATH _ROOT _group _subgroup _LINE
 
 @POST
-S("type")= N("$text",2);
+S.type= N2.$text;
 single();
 @RULES
 _qualified <- \; minimally \- qualified @@
